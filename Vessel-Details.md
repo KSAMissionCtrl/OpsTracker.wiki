@@ -46,4 +46,44 @@ This area at the bottom of the page can be used differently depending on the cur
 
 ![](https://i.imgur.com/mJfowRu.png)
 
-Various images depicting mission states or information such as blueprints can be shown with tooltips on mouse over that will contain more information
+Various images depicting mission states or information such as blueprints can be shown with tooltips on mouse over that will contain more information. These images are completely freeform and stick to no structure or format and simply apply to the current state of the current mission.
+
+## Launch Location
+
+![](https://i.imgur.com/MwFNuIn.png)
+
+Some states early on in the mission can use the dynamic map to show the location from where the vessel is being launched on the surface of Kerbin
+
+## Trajectory Tracking
+
+![](https://i.imgur.com/L9qF9uM.png)
+
+A basic extension of the launch location feature has the icon move with each vessel state during a launch ascent to show the progress of the vessel as it travels downrange, up into the air and back down during its flight
+
+## Orbital Tracking
+
+![](https://i.imgur.com/wLScRfb.png)
+
+A more complex use of the dynamic map is plotting the path of a vessel on orbit across the surface of the body, which can at times be a lengthy computation. The Operations Tracker will always try to render 3 complete orbits of a vessel, successively colored green, yellow and red. If the total time of 3 orbits exceeds 100,000 seconds then a notice will appear asking if 1 orbit should be rendered instead of 3. Regardless of the choice made by the user, the calculations can be stopped at any time and the results will still be plotted. So if you go for 3 and decide it's taking too long you can still see what was calculated up to that point. Once a plot is displayed, a button will appear on the map allowing you to re-run the calculations from the current time to refresh the data.
+
+Clicking on the representative marker for the vessel, which will depend on the vessel type, will open a popup with information on its current position, velocity and altitude above sea level.
+
+Hovering the cursor over an orbital line will popup information on which orbit it is and at what time and date the vessel will arrive at that location over the surface. Clicking on the line will display even more data such as the velocity and altitude the vessel will be at that point in time. (**NOTE:** due to current Known Issues this ability is only available when the map is sized up. See this section for details).
+
+If you leave the vessel page while a calculation is running, it will be paused as long as you either visit the body page of the orbiting vessel or a crew page. Returning directly to the same vessel page will cause the calculations to continue from where they left off. If you switch to viewing another vessel or a body that is not the one being orbited by the vessel running calculations, the process will be terminated. Once the calculations are complete, they do not have to be run again when you come back to that vessel page as long as you haven't switched to another or begun a new session by closing and re-opening the tab or refreshing the page in the browser.
+
+Apoapsis and Periapsis markers will appear along the orbit and can be clicked on to see at what date and time the vessel will reach these positions and how much time remains until then. Once a marker is passed it will move to the next orbit or be removed from the map if no further orbits have been plotted.
+
+Individual orbits can have their visibility toggled via the [Layers control](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Surface-Map#layers-control), and any markers associated with that orbit will also be shown/hidden.
+
+## Static Orbit Display
+
+![](https://i.imgur.com/e4ONoSI.png)
+
+Surface plotting of vessels on orbit will only be done if the orbital data loaded for that state matches the orbital data loaded for the Orbital View, or the _current_ orbital data. If you peruse back in the mission history and reach a state where the orbit was different than it is for the current time then you will see a static representation of the orbit from the ecliptic and polar viewpoints to get an idea of its previous shape. The viewpoints are consistent across orbital changes so moving through the history states you can get an accurate sense of relative motion in the changes made to the orbit over time.
+
+This orbital view can also be used for current orbital states if the body being orbited has no surface map data. In this instance an information box will also appear to still give current position, velocity and altitude data for the vessel over the surface, which can't yet be displayed.
+
+# The Vessel Map vs The Surface Map
+
+The surface map shown for vessels is the same exact map shown for bodies, so more information on using the map can be found in the Surface Map section. However there is one distinct difference in that the map view for vessels is much smaller than that for bodies. This can be changed however with a map button under the Zoom control that is shown only when viewing vessels. This button with an Up Arrow will increase the size to match that of the map displayed from a body view. The button will switch to a Down Arrow and will allow the map to be downsized again to display the vessel details once more. Additionally vessel plots will not display when switching over to the body view of the surface using the Globe icon under the Zoom control.
