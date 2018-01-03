@@ -1,0 +1,49 @@
+When in the [Orbital View](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Orbital-View) you can select a body and be given the option to view its surface map if such data is available. Clicking this option will hide the Orbital View and load a [Leaflet](http://leafletjs.com/) map you can interact with in various ways. You can return to the Orbital View by clicking the Close button beneath the Zoom & Fullscreen controls.
+
+**NOTE:** The map is currently a bit finicky on load sometimes but can generally be fixed by selecting the Fullscreen option beneath the Zoom controls
+
+![](https://i.imgur.com/Y8lDnYJ.png)
+
+# Map Interaction
+
+The map needs focus in order to be interacted with, so some times you may need to click anywhere on the map to make it the active control, after which you can do the following:
+
+* **Zoom** - Using the mousewheel will zoom the map in and out, focused on the current position of the cursor
+* **Pan** - clicking and holding the left or middle mouse button will let you drag the view around. There is no bounds checking or wrap-around tiling and you can pan well off the map, but zooming out will re-orient you quickly
+
+Clicking on paths and markers can open popups with additional details. Multiple popups can exist on the map at once and some can be closed individually with X markers in the upper-right corner. All popups will close upon clicking anywhere on the map surface, however clicking and dragging will not close popups.
+
+# Map Controls
+
+In the upper-left corner you will find the Zoom control, which you can click to zoom in and out until the max/min zoom levels are reached, at which point the + or - will become disabled. Beneath the Zoom control is the option to take the map into a fullscreen view, which you can exit out of with the Esc key.
+
+In the lower-left you will find the Cursor Information control, which will tell you details about what lies beneath the current cursor position. You can click on the control to change the latitude and longitude readout between decimal degrees and degrees, minutes, seconds. Below the control is a scale bar for the current view.
+
+In the upper-right corner you will find the Layers control, which you can use to show and hide various elements on the map, and is covered in detail below.
+
+All map controls are hidden when the cursor is not over the map.
+
+## Layers Control
+
+![](https://i.imgur.com/IZCQHUj.png)
+
+The Layers control will contain any elements that can be added or removed from the map. At the top will be a listing of different Base Layers, which can include aerial/satellite, terrain elevation, slope or biome depending on the data that is available for that body. This will determine the tiles that show for the surface.
+
+Beneath the Base Layers will be optional layers that can include markers and paths. Any of following layers can be found on all bodies that have a surface:
+
+* **Flags** - Any flags that have been planted on the surface of the body will show up at their locations, and you can click on each of them to learn more about the flag and possibly jump to a mission report or image that provides additional context and information
+* **Points of Interest** - Locations on the surface that one might find interesting are marked with these pins. Clicking on them will reveal what makes this location worth mentioning
+* **Anomalies** - Strange signatures picked up by orbiting probes or surface exploration are marked with these pins. Clicking on them will reveal whatever additional information, if any, has been collected about this signature
+* **Labels** - The names of craters, rivers, lakes, cities, locations, etc will be marked with labels. Hovering over the label marker will show the name of the feature, clicking on it will center and zoom the map all the way in on that location
+* **Custom Pins** - This layer will include any pins added to the map through the URL Commands
+
+While this data is being loaded into the map the Layers control will remain expanded with a loading icon visible.
+
+# URL Commands
+
+You can add several commands to the end of the URL to perform actions to the surface map upon page load. Variables enclosed in <> are required whereas variables in [] are optional. These commands will only have an effect for bodies with a surface map available.
+
+* `&loc=<lat>,<lng>,[popup text]` - Adds a pin to the map at the given coordinates, with an optional popup. If only one pin is added, it will be focused on and the popup made visible after page load. If multiple pins are added, the map will zoom in as much as possible while still being able to see all the pins. Example showing three pins: `http://www.kerbalspace.agency/Tracker/tracker.asp?body=Kerbin-System&loc=12.3658,-2.241587,1st pin&loc=-6.354,25,2nd pin goes <b>BOOM</b>&loc=55,105`
+* `&center=<lat>,<lng>` - Will zoom in and center the view at this point upon loading the map. Example: `http://www.kerbalspace.agency/Tracker/tracker.asp?body=Kerbin-System&center=0,-74`
+* `&layer=<layerNames>` - Display the given layer(s) upon map load, using their names or in some cases shorthand. Example 1: `http://www.kerbalspace.agency/Tracker/tracker.asp?body=Kerbin-System&layer=poi,label`. The comma separator, or any separator, is also not required. Example 2: `http://www.kerbalspace.agency/Tracker/tracker.asp?body=Kerbin-System&points of interest flaglabel` will show three layers. Layer names will always include the least possible term, so `flag` or `flags`, `anomaly` or `anomalies` will all work. Custom pins layer will always show on load, so that is not included. This command works with _any_ layer name you see appearing in the Layer control, not just the examples shown in the image above
+* `&map` - all the previous commands will display the surface map upon page load but if you want to show the map without doing anything else to it, use this command without any variables. Example: `http://www.kerbalspace.agency/Tracker/tracker.asp?body=Kerbin-System&map`
