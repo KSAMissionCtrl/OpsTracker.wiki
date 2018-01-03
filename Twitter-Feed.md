@@ -1,0 +1,3 @@
+You can always get the latest news and information about KSA operations via our [twitter account](https://twitter.com/KSA_MissionCtrl), which is our main source of communication. The feed widget along the sidebar will update with any new tweets that are posted. If you are viewing a vessel or crew member you will likely be switched over to their individual twitter feed if it is available. This feed will allow you to quickly catch up on all tweets pertaining specifically to this vessel/crew member however it only updates about once per day. You can switch between the crew-/vessel-specific source and the main twitter feed.
+
+![](https://i.imgur.com/a1sKF2n.png)
