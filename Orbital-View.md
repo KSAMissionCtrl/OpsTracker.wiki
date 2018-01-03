@@ -16,7 +16,7 @@ The figure is enclosed within a draw rectangle, which can be broken out of, with
 
 Only left-clicking will select objects. Not all objects in the figure can be selected but the following can:
 
-* **Bodies** - any planet or moon can be selected for more information (see [Body Information Dialog](https://github.com/KSAMissionCtrl/OpsTracker/wiki/_new#body-information-dialog)) by clicking on the sphere that represents the body (_not_ the SOI). In the case of small bodies that cannot be seen easily, clicking on the orbital line itself will reveal the location of the body, which can then be click on.
+* **Bodies** - any planet or moon can be selected for more information (see [Body Information Dialog](#body-information-dialog)) by clicking on the sphere that represents the body (_not_ the SOI). In the case of small bodies that cannot be seen easily, clicking on the orbital line itself will reveal the location of the body, which can then be click on.
 * **Vessels/Asteroids** - in the case of vessels/asteroids, you can always click on their orbit line to select them, or on their position if you can see it. Once a vessel or asteroid's orbit is selected, clicking on its position will bring you to its Vessel Details page.
 
 Any names that are visible can be clicked on as well, which acts the same as selecting their position sphere.
