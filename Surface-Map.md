@@ -8,7 +8,7 @@ When in the [Orbital View](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Orb
 
 The map needs focus in order to be interacted with, so some times you may need to click anywhere on the map to make it the active control, after which you can do the following:
 
-* **Zoom** - Using the mousewheel will zoom the map in and out, focused on the current position of the cursor
+* **Zoom** - Using the mouse wheel will zoom the map in and out, focused on the current position of the cursor
 * **Pan** - clicking and holding the left or middle mouse button will let you drag the view around. There is no bounds checking or wrap-around tiling and you can pan well off the map, but zooming out will re-orient you quickly
 
 Clicking on paths and markers can open popups with additional details. Multiple popups can exist on the map at once and some can be closed individually with X markers in the upper-right corner. All popups will close upon clicking anywhere on the map surface, however clicking and dragging will not close popups.
@@ -41,9 +41,9 @@ While this data is being loaded into the map the Layers control will remain expa
 
 # URL Commands
 
-You can add several commands to the end of the URL to perform actions to the surface map upon page load. Variables enclosed in <> are required whereas variables in [] are optional. These commands will only have an effect for bodies with a surface map available.
+You can add several commands to the end of the URL to perform actions to the surface map upon page load. Variables enclosed in <> are required whereas variables in [] are optional. These commands will only have an effect for bodies with a surface map available. All commands can be used together unless otherwise specified.
 
 * `&loc=<lat>,<lng>,[popup text]` - Adds a pin to the map at the given coordinates, with an optional popup. If only one pin is added, it will be focused on and the popup made visible after page load. If multiple pins are added, the map will zoom in as much as possible while still being able to see all the pins. Example showing three pins: `http://www.kerbalspace.agency/Tracker/tracker.asp?body=Kerbin-System&loc=12.3658,-2.241587,1st pin&loc=-6.354,25,2nd pin goes <b>BOOM</b>&loc=55,105`
 * `&center=<lat>,<lng>` - Will zoom in and center the view at this point upon loading the map. Example: `http://www.kerbalspace.agency/Tracker/tracker.asp?body=Kerbin-System&center=0,-74`
 * `&layer=<layerNames>` - Display the given layer(s) upon map load, using their names or in some cases shorthand. Example 1: `http://www.kerbalspace.agency/Tracker/tracker.asp?body=Kerbin-System&layer=poi,label`. The comma separator, or any separator, is also not required. Example 2: `http://www.kerbalspace.agency/Tracker/tracker.asp?body=Kerbin-System&points of interest flaglabel` will show three layers. Layer names will always include the least possible term, so `flag` or `flags`, `anomaly` or `anomalies` will all work. Custom pins layer will always show on load, so that is not included. This command works with _any_ layer name you see appearing in the Layer control, not just the examples shown in the image above
-* `&map` - all the previous commands will display the surface map upon page load but if you want to show the map without doing anything else to it, use this command without any variables. Example: `http://www.kerbalspace.agency/Tracker/tracker.asp?body=Kerbin-System&map`
+* `&map` - all the previous commands will display the surface map upon page load but if you want to show the map without doing anything else to it, use this command without any variables. Example: `http://www.kerbalspace.agency/Tracker/tracker.asp?body=Kerbin-System&map`. This command is not meant to be used with any other commands as that would just be repetitive.
