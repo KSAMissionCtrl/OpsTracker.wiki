@@ -4,10 +4,10 @@ When you click on a body (planet or moon) in the Operations Menu under the Activ
 
 # Manipulating the 3D Figure
 
-First, in order to control the 3D figure it must be the active control, which means in some cases you will have to click anywhere on it to give it focus. After that, you can do any of the following actions:
+First, in order to affect the 3D figure it must be the active control, which means in some cases you will have to click anywhere on it to give it focus. After that, you can do any of the following actions:
 
-* **Zoom** - Using the mousewheel, the figure will zoom in on the location of the cursor
-* **Pan** - clicking the mousewheel and dragging will move the camera around the 3D space
+* **Zoom** - Using the mouse wheel, the figure will zoom in on the location of the cursor
+* **Pan** - clicking the mouse wheel and dragging will move the camera around the 3D space
 * **Rotate** - clicking and holding the left or right mouse button will allow you to rotate the view about the current center of focus, which was last defined by a zoom or pan action. The rotation will continue if the mouse button is released while the mouse it still in motion. A single click will stop the spin
 
 The figure is enclosed within a draw rectangle, which can be broken out of, with orbits and bodies being clipped from sight due to panning and zooming. If you can't bring them back into view, clicking the icon in the upper-right corner of the figure will reset it back to its initial load state.
@@ -16,8 +16,8 @@ The figure is enclosed within a draw rectangle, which can be broken out of, with
 
 Only left-clicking will select objects. Not all objects in the figure can be selected but the following can:
 
-* **Bodies** - any planet or moon can be selected for more information (see [Body Information Dialog](#body-information-dialog)) by clicking on the sphere that represents the body (_not_ the SOI). In the case of small bodies that cannot be seen easily, clicking on the orbital line itself will reveal the location of the body, which can then be click on.
-* **Vessels/Asteroids** - in the case of vessels/asteroids, you can always click on their orbit line to select them, or on their position if you can see it. Once a vessel or asteroid's orbit is selected, clicking on its position will bring you to its Vessel Details page.
+* **Bodies** - any planet or moon can be selected for more information (see [Body Information Dialog](#body-information-dialog)) by clicking on the sphere that represents the body (_not_ the SOI). In the case of small bodies that cannot be seen easily, clicking on the orbital line itself will reveal the location of the body, which can then be clicked on.
+* **Vessels/Asteroids** - in the case of vessels/asteroids, you can always click on their orbit line to select them, or on their position if you can see it. Once a vessel or asteroid's orbit is selected, clicking on its position will bring you to its [Vessel Details](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Vessel-Details) page.
 
 Any names that are visible can be clicked on as well, which acts the same as selecting their position sphere.
 
@@ -32,7 +32,7 @@ You can control the information that is shown on the figure using the check boxe
 
 # Vessel/Asteroid Filters
 
-If there are any vessels or asteroids in orbit around bodies in the system they will be loaded after the figure has initialized and in the lower-right corner will appear check boxes to let you declutter the view by showing/hiding only certain types of trajectories. Any types not loaded will be disabled.
+If there are any vessels or asteroids currently in orbit around bodies in the system they will be loaded after the figure has initialized and in the lower-right corner will appear check boxes to let you declutter the view by showing/hiding only certain types of trajectories. Any types not loaded will be disabled.
 
 # Body Information Dialog
 
