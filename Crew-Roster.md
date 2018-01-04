@@ -24,6 +24,6 @@ The amount of information shown here can vary slightly depending on the crew mem
 * **Total Science Collected** - Science collection is only accumulated if the crew member is directly responsible for gathering the science, and does not always reflect the total amount of science gathered by the missions themselves
 * **Total Mission Distance** - The amount of kilometers that have been accumulated during the time spent performing mission-related duties aboard a mission vehicle
 * **Current Status** - What tasks or mission the crew member is performing at this time. Hover over the description for more information
-* **Current Assignment** - What mission or program the crew member currently spends the majority of their time participating in
+* **Current Assignment** - What mission or program the crew member currently spends the majority of their time participating in. Hover over the name to learn more about their assigned roles
 * **Past Missions** - Contains a complete listing of all the missions participated in by the crew member, which you can select to take you to the report for that mission on the KSA website
 * **Earned Ribbons** - Notable achievements by crew members are commemorated by ribbons, which can be hovered over to display additional information on what each one means. There are successive ribbons that can replace past-earned ribbons and these are hidden by default but can be shown with an option given below the ribbons
