@@ -42,6 +42,8 @@ There are a total of 16 data fields that can be used to show additional details 
 
 This area at the bottom of the page can be used differently depending on the current mission state being displayed. All the possibilities are given examples below.
 
+**NOTE:** The dynamic map is currently a bit finicky on load sometimes but can generally be fixed by selecting the Fullscreen option beneath the Zoom controls or upsizing the map
+
 ## General Information
 
 ![](https://i.imgur.com/aXQ8c6w.png)
