@@ -1,4 +1,4 @@
-When you select an individual vessel or asteroid from the Operations Menu or the Orbital View you will be taken to its details page where you can learn a huge amount of information about the vessel's current state and its history. The details page is broken down into three main sections. The **Info Box** contains a visual look at the vessel (not usually available for asteroids) and detailed information about the background and current state. The **Data Box** contains varying amounts of details about the operational status of the vessel. The **Content Area** can provide additional information depending on the current state of the vessel.
+When you select an individual vessel or asteroid from the [Operations Menu](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Navigation#the-operations-menu) or the [Orbital View](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Orbital-View) you will be taken to its details page where you can learn a huge amount of information about the vessel's current state and its history. The details page is broken down into three main sections. The **Info Box** contains a visual look at the vessel (not usually available for asteroids) and detailed information about the background and current state. The **Data Box** contains varying amounts of details about the operational status of the vessel. The **Content Area** can provide additional information depending on the current state of the vessel.
 
 ![](https://i.imgur.com/e7ZEOme.png)
 
@@ -20,11 +20,11 @@ The state of the vessel is given at the bottom of the Info Box, and clicking for
 
 ![](https://i.imgur.com/bRPcbuP.png)
 
-In some states the Info Box will display a series of dots over the vessel when the mouse is on the image. Hovering your cursor over them will bring up detailed information about the part under that dot or pointed to by that dot. The dots will not display when the cursor is off the image, but they should fade out after initial data load to at least let you know they are there.
+In some states the Info Box will display a series of dots over the vessel when the mouse is on the image. Hovering your cursor over them will bring up detailed information about the part under that dot or pointed to by that dot. The dots will not display when the cursor is off the image, but they should appear and fade out after initial data load to at least let you know they are there.
 
 # The Data Box
 
-There are a total of 16 data fields that can be used to show additional details about the current state of the vessel and not all are currently being used by the Ops Tracker nor will all appear at all times - only if the vessel has that data to display will the field be shown. All image icons that appear in a data field can be hovered over with the mouse cursor for a tooltip with additional information. Text can also contain additional details in tooltips, identified by a dotted underline. The data fields will always appear in the following order:
+There are a total of 16 data fields that can be used to show additional details about the current state of the vessel and not all are currently being used by the Operations Tracker nor will all appear at all times - only if the vessel has that data to display will the field be shown. All image icons that appear in a data field can be hovered over with the mouse cursor for a tooltip with additional information. Text can also contain additional details in tooltips, identified by a dotted underline. The data fields will always appear in the following order:
 
 * **Mission Start Date** - This can refer to various events such as the time a vessel was launched, detached from a carrier, or discovered. The date displayed will contain a tooltip with additional information such as the current Mission Elapsed Time if it is still ongoing, the actual start time if you are viewing the date of a scrubbed launch, or the total elapsed mission time and how it ended if it has been completed or terminated
 * **Average Velocity** - For vessels in space this will display the average velocity, in kilometers per second, it travels along its trajectory - which could be an orbit or a hyperbolic escape path. The data field also has a tooltip showing specific speeds at its highest and lowest point along the current trajectory
@@ -36,7 +36,7 @@ There are a total of 16 data fields that can be used to show additional details 
 * **Crew** - An icon will be given for each crew member aboard the vessel with a tooltip that includes their name, the date they boarded and their current elapsed time aboard in years and days. Clicking on the crew icon will take you to their Crew Details page
 * **Resources** - All the resources currently aboard the vessel are listed by their icons in this field. Details on the current amount and total capacity for each resource can be found in their tooltips
 * **Comms** - Any communications devices are displayed here with either an antenna or dish icon to denote their transmission type. Tooltips are available to give details on signal delay and what Deep Space Network station or other vessel the dishes are currently targeting
-* **Last Update** - The time at which this update for the vessel was posted, which means all the data in the Data Box was valid prior to this time (for example new crew members could have come aboard but the orbital information could still be the same as the previous update). Tooltip information will convert this to local time of the user and also include a count of distance traveled in kilometers up to this point
+* **Last Update** - The time at which this update for the vessel was posted, which means all the data in the Data Box was valid prior to this time (for example new crew members could have come aboard but the orbital information could still be the same as the previous update). Tooltip information will convert this to local time of the user and also include a count of distance traveled in kilometers up to this point, if available
 
 # The Content Box
 
@@ -44,7 +44,7 @@ This area at the bottom of the page can be used differently depending on the cur
 
 ## General Information
 
-![](https://i.imgur.com/mJfowRu.png)
+![](https://i.imgur.com/aXQ8c6w.png)
 
 Various images depicting mission states or information such as blueprints can be shown with tooltips on mouse over that will contain more information. These images are completely freeform and stick to no structure or format and simply apply to the current state of the current mission.
 
@@ -68,7 +68,7 @@ A more complex use of the dynamic map is plotting the path of a vessel on orbit 
 
 Clicking on the representative marker for the vessel, which will depend on the vessel type, will open a popup with information on its current position, velocity and altitude above sea level.
 
-Hovering the cursor over an orbital line will popup information on which orbit it is and at what time and date the vessel will arrive at that location over the surface. Clicking on the line will display even more data such as the velocity and altitude the vessel will be at that point in time. (**NOTE:** due to current Known Issues this ability is only available when the map is sized up. See this section for details).
+Hovering the cursor over an orbital line will popup information on which orbit it is and at what time and date the vessel will arrive at that location over the surface. Clicking on the line will display even more data such as the velocity and altitude the vessel will be at that point in time. (**NOTE:** due to current [Known Issues](https://github.com/KSAMissionCtrl/OpsTracker#known-issues) this ability is only available when the map is sized up).
 
 If you leave the vessel page while a calculation is running, it will be paused as long as you either visit the body page of the orbiting vessel or a crew page. Returning directly to the same vessel page will cause the calculations to continue from where they left off. If you switch to viewing another vessel or a body that is not the one being orbited by the vessel running calculations, the process will be terminated. Once the calculations are complete, they do not have to be run again when you come back to that vessel page as long as you haven't switched to another or begun a new session by closing and re-opening the tab or refreshing the page in the browser.
 
@@ -80,10 +80,10 @@ Individual orbits can have their visibility toggled via the [Layers control](htt
 
 ![](https://i.imgur.com/e4ONoSI.png)
 
-Surface plotting of vessels on orbit will only be done if the orbital data loaded for that state matches the orbital data loaded for the Orbital View, or the _current_ orbital data. If you peruse back in the mission history and reach a state where the orbit was different than it is for the current time then you will see a static representation of the orbit from the ecliptic and polar viewpoints to get an idea of its previous shape. The viewpoints are consistent across orbital changes so moving through the history states you can get an accurate sense of relative motion in the changes made to the orbit over time.
+Surface plotting of vessels on orbit will only be done if the orbital data loaded for that state matches the orbital data loaded for the Orbital View, which is the _current_ orbital data. If you peruse back in the mission history and reach a state where the orbit was different than it is for the current time then you will see a static representation of the orbit from the ecliptic and polar viewpoints to get an idea of its previous shape. The viewpoints are consistent across orbital changes so moving through the history states you can get an accurate sense of relative motion in the changes made to the orbit over time.
 
 This orbital view can also be used for current orbital states if the body being orbited has no surface map data. In this instance an information box will also appear to still give current position, velocity and altitude data for the vessel over the surface, which can't yet be displayed.
 
 # The Vessel Map vs The Surface Map
 
-The surface map shown for vessels is the same exact map shown for bodies, so more information on using the map can be found in the Surface Map section. However there is one distinct difference in that the map view for vessels is much smaller than that for bodies. This can be changed however with a map button under the Zoom control that is shown only when viewing vessels. This button with an Up Arrow will increase the size to match that of the map displayed from a body view. The button will switch to a Down Arrow and will allow the map to be downsized again to display the vessel details once more. Additionally vessel plots will not display when switching over to the body view of the surface using the Globe icon under the Zoom control.
+The surface map shown for vessels is the same exact map shown for bodies, so more information on using the map can be found in the [Surface Map](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Surface-Map) section. However there is one distinct difference in that the map view for vessels is much smaller than that for bodies. This can be changed with a map button under the Zoom control that is shown only when viewing vessels. This button with an Up Arrow will increase the size to match that of the map displayed from a body view. The button will switch to a Down Arrow and will allow the map to be downsized again to display the vessel details once more. Additionally vessel plots will not display when switching over to the body view of the surface using the Globe icon under the Zoom control.
