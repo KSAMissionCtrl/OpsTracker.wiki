@@ -39,6 +39,18 @@ Beneath the Base Layers will be optional layers that can include markers and pat
 
 While this data is being loaded into the map the Layers control will remain expanded with a loading icon visible.
 
+# Surface Tracks
+
+## Flight Plotting
+
+![](https://i.imgur.com/sekIWeD.png)
+
+Aircraft in the Inactive Vessels section of the [Operations Menu](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Navigation) can be selected to show their flight history as a surface track on the map. If Kerbin is not yet loaded, then the orbital figure will update before the surface map is displayed, otherwise the map will be shown if it is not. You can add as many aircraft plots to the map as you wish by selecting them from the menu. They will not appear when viewing [Vessel Details](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Vessel-Details) but will be re-loaded when the surface map is displayed again.
+
+You can hover over the surface track for details of that point in the flight. Clicking for more information allows you to see where mission waypoints are located, get a photo from the flight, details about the mission itself and a link to the mission report. You can also remove the path from the map, although this can also be done using the Layer Control. The only difference is removing the path will make it no longer selectable in the Layer Control and you will have to select it in the Operations Menu to bring it back into view. Removed paths will also not be re-added to the map when returning from a Vessel Details page.
+
+**NOTE:** because you can't (yet) zoom in very close the flight data is loaded in 30s intervals for faster loading of very long flights
+
 # URL Commands
 
 You can add several commands to the end of the URL to perform actions to the surface map upon page load. Variables enclosed in <> are required whereas variables in [] are optional. These commands will only have an effect for bodies with a surface map available. All commands can be used together unless otherwise specified.
@@ -46,4 +58,5 @@ You can add several commands to the end of the URL to perform actions to the sur
 * `&loc=<lat>,<lng>,[popup text]` - Adds a pin to the map at the given coordinates, with an optional popup. If only one pin is added, it will be focused on and the popup made visible after page load. If multiple pins are added, the map will zoom in as much as possible while still being able to see all the pins. Example showing three pins: `http://www.kerbalspace.agency/Tracker/tracker.asp?body=Kerbin-System&loc=12.3658,-2.241587,1st pin&loc=-6.354,25,2nd pin goes <b>BOOM</b>&loc=55,105`
 * `&center=<lat>,<lng>` - Will zoom in and center the view at this point upon loading the map. Example: `http://www.kerbalspace.agency/Tracker/tracker.asp?body=Kerbin-System&center=0,-74`
 * `&layer=<layerNames>` - Display the given layer(s) upon map load, using their names or in some cases shorthand. Example 1: `http://www.kerbalspace.agency/Tracker/tracker.asp?body=Kerbin-System&layer=poi,label`. The comma separator, or any separator, is also not required. Example 2: `http://www.kerbalspace.agency/Tracker/tracker.asp?body=Kerbin-System&points of interest flaglabel` will show three layers. Layer names will always include the least possible term, so `flag` or `flags`, `anomaly` or `anomalies` will all work. Custom pins layer will always show on load, so that is not included. This command works with _any_ layer name you see appearing in the Layer control, not just the examples shown in the image above
+* `&flt` - the name of a flight database to load to display a surface track. Can be chained, currently only recognizes the actual database name
 * `&map` - all the previous commands will display the surface map upon page load but if you want to show the map without doing anything else to it, use this command without any variables. Example: `http://www.kerbalspace.agency/Tracker/tracker.asp?body=Kerbin-System&map`. This command is not meant to be used with any other commands as that would just be repetitive.
