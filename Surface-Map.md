@@ -49,7 +49,7 @@ Aircraft in the Inactive Vessels section of the [Operations Menu](https://github
 
 You can hover over the surface track for details of that point in the flight. Clicking for more information allows you to see where mission waypoints are located, get a photo from the flight, details about the mission itself and a link to the mission report. You can also remove the path from the map, although this can also be done using the Layer Control. The only difference is removing the path will make it no longer selectable in the Layer Control and you will have to select it in the Operations Menu to bring it back into view. Removed paths will also not be re-added to the map when returning from a Vessel Details page.
 
-**NOTE:** because you can't (yet) zoom in very close the flight data is loaded in 30s intervals for faster loading of very long flights
+**NOTE:** because you can't (yet) zoom in very close the flight data is loaded in 15s intervals for faster loading of very long flights
 
 # URL Commands
 
