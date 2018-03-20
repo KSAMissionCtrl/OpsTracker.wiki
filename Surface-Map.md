@@ -39,6 +39,14 @@ Beneath the Base Layers will be optional layers that can include markers and pat
 
 While this data is being loaded into the map the Layers control will remain expanded with a loading icon visible.
 
+# Measurement Control
+
+![](https://i.imgur.com/VPO78mg.png)
+
+Clicking on the ruler button in the upper-left of the map will allow you to measure distances across the surface of the currently loaded body. Click anywhere on the map to begin drawing a line that will read out distance as it is extended across the map. Clicking again once will place a waypoint and allow the path to move in a new direction. Double-clicking will end the path and display a list of all the points placed. You can then start to draw as many additional paths as you want. Clicking the ruler button will deactivate the measurement tool and erase the paths - they are not saved. If multiple paths are laid down, you can click once on the end measurement bubble if you want to re-open the popup containing a list of the waypoint coordinates.
+
+**NOTE** The original plugin was giving results that were off roughly by a factor of 10. This has been corrected but not with much accuracy over long distances. If you are covering more than a few hundred kilometers we recommend using the waypoint coordinates output and copying them into our online tool for more accurate distance measurement (in the above screenshot, the final distance was off by 134.877km). We will look into a more accurate correction for a later update.
+
 # Surface Tracks
 
 ## Flight Plotting
