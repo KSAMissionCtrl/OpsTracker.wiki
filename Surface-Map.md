@@ -36,6 +36,7 @@ Beneath the Base Layers will be optional layers that can include markers and pat
 * **Anomalies** - Strange signatures picked up by orbiting probes or surface exploration are marked with these pins. Clicking on them will reveal whatever additional information, if any, has been collected about this signature
 * **Labels** - The names of craters, rivers, lakes, cities, locations, etc will be marked with labels. Hovering over the label marker will show the name of the feature, clicking on it will center and zoom the map all the way in on that location
 * **Custom Pins** - This layer will include any pins added to the map through the URL Commands
+* **Sun/Terminator** - This layer will show the current position of the sun and the night/day areas of the body. It is updated once every second.
 
 While this data is being loaded into the map the Layers control will remain expanded with a loading icon visible.
 
