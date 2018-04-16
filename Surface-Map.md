@@ -16,7 +16,7 @@ Clicking on paths and markers can open popups with additional details. Multiple 
 
 # Map Controls
 
-In the upper-left corner you will find the Zoom control, which you can click to zoom in and out until the max/min zoom levels are reached, at which point the + or - will become disabled. Beneath the Zoom control is the option to take the map into a fullscreen view, which you can exit out of with the Esc key.
+In the upper-left corner you will find the Zoom control, which you can click to zoom in and out until the max/min zoom levels are reached, at which point the + or - will become disabled. Beneath the zoom control is the option to take the map into a fullscreen view, which you can exit out of with the Esc key. Further below is an X button that will close the map and return you to the [Orbital View](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Orbital-View). You can also do this by clicking on the planet in the [Operations Menu](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Navigation). Additional buttons may appear here and are detailed in their related Wiki areas.
 
 In the lower-left you will find the Cursor Information control, which will tell you details about what lies beneath the current cursor position. You can click on the control to change the latitude and longitude readout between decimal degrees and degrees, minutes, seconds. Below the control is a scale bar for the current view.
 
