@@ -8,8 +8,9 @@ When in the [Orbital View](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Orb
 
 The map needs focus in order to be interacted with, so some times you may need to click anywhere on the map to make it the active control, after which you can do the following:
 
-* **Zoom** - Using the mouse wheel will zoom the map in and out, focused on the current position of the cursor
+* **Zoom** - using the mouse wheel will zoom the map in and out, focused on the current position of the cursor
 * **Pan** - clicking and holding the left or middle mouse button will let you drag the view around. There is no bounds checking or wrap-around tiling and you can pan well off the map, but zooming out will re-orient you quickly
+* **Context Menu** - right-clicking on the map will show a context menu with various options, depending on whether you clicked on the map itself, a marker, a path, etc. If additional explanation of these options is needed, you will find it in the Wiki section that it applies to
 
 Clicking on paths and markers can open popups with additional details. Multiple popups can exist on the map at once and some can be closed individually with X markers in the upper-right corner. All popups will close upon clicking anywhere on the map surface, however clicking and dragging will not close popups.
 
