@@ -57,7 +57,25 @@ Clicking on the ruler button in the upper-left of the map will allow you to meas
 
 Aircraft in the Inactive Vessels section of the [Operations Menu](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Navigation) can be selected to show their flight history as a surface track on the map. If Kerbin is not yet loaded, then the orbital figure will update before the surface map is displayed, otherwise the map will be shown if it is not. You can add as many aircraft plots to the map as you wish by selecting them from the menu. They will not appear when viewing [Vessel Details](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Vessel-Details) but will be re-loaded when the surface map is displayed again.
 
-You can hover over the surface track for details of that point in the flight. Clicking for more information allows you to see where mission waypoints are located, get a photo from the flight, details about the mission itself and a link to the mission report. You can also remove the path from the map, although this can also be done using the Layer Control. The only difference is removing the path will make it no longer selectable in the Layer Control and you will have to select it in the Operations Menu to bring it back into view. Removed paths will also not be re-added to the map when returning from a Vessel Details page.
+You can hover over the surface track for details of that point in the flight. Clicking on the line will create a static popup with the data from that point in the flight along with the following options:
+
+### Mission Information
+
+https://camo.githubusercontent.com/c95e307682aed1006cab7a6b856e40b971c5c688/68747470733a2f2f692e696d6775722e636f6d2f73656b495765442e706e67
+
+This information appears in a dialog box and allows you to see where mission waypoints are located, get a photo from the flight, details about the mission itself and a link to the mission report. If you are in fullscreen map mode, the popup will inform you that you need to exit fullscreen via the Esc key to see the dialog. To prevent you from selecting another path, the dialog will not allow other interactions on the page until it is closed.
+
+### Remove Track
+
+You can also remove the path from the map, although this can also be done using the Layer Control. The only difference is removing the path will make it no longer selectable in the Layer Control and you will have to select it in the Operations Menu to bring it back into view. Removed paths will also not be re-added to the map when returning from a Vessel Details page.
+
+### Flight Data
+
+Showing the flight data will redraw the path as a heat line with various colors representing various values. This is currently only set to show variations in elevation above sea level, but future plans will include the option to switch to velocity as well as display a key with value ranges so you can interpret the colors.
+
+### Timeline Playback
+
+
 
 **NOTE:** because you can't (yet) zoom in very close the flight data is loaded in 15s intervals for faster loading of very long flights
 
