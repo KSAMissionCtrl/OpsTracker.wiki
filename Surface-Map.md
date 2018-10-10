@@ -61,9 +61,9 @@ You can hover over the surface track for details of that point in the flight. Cl
 
 ### Mission Information
 
-https://camo.githubusercontent.com/c95e307682aed1006cab7a6b856e40b971c5c688/68747470733a2f2f692e696d6775722e636f6d2f73656b495765442e706e67
+![](https://i.imgur.com/rE0r2WZ.png)
 
-This information appears in a dialog box and allows you to see where mission waypoints are located, get a photo from the flight, details about the mission itself and a link to the mission report. If you are in fullscreen map mode, the popup will inform you that you need to exit fullscreen via the Esc key to see the dialog. To prevent you from selecting another path, the dialog will not allow other interactions on the page until it is closed.
+This information appears in a dialog box and allows you to see where any mission waypoints are located, get a photo from the flight, details about the mission itself and a link to the mission report. If you are in fullscreen map mode, the popup will inform you that you need to exit fullscreen via the Esc key to see the dialog. To prevent you from selecting another path, the dialog will not allow other interactions on the page until it is closed.
 
 ### Remove Track
 
@@ -75,7 +75,9 @@ Showing the flight data will redraw the path as a heat line with various colors 
 
 ### Timeline Playback
 
+![](https://i.imgur.com/0szeifo.png)
 
+Above these three options are buttons that will allow you to traverse the mission timeline forwards or backwards. To do so in single-step increments use the < and > buttons. Clicking once on either the << or >> buttons will update the timeline and then continue to automatically update it in the given direction once every second. Click the same button to stop the update or click the other button to reverse the update. If the timeline is auto-updating you can still use the single-step buttons to work the opposite direction or speed up the current direction but this will not stop the auto-update. The popup will stay centered in the map to keep the mouse cursor over the buttons. When you reach the start or end of the mission the appropriate buttons will grey out and become unusable until the timeline is advanced in the opposite direction.
 
 **NOTE:** because you can't (yet) zoom in very close the flight data is loaded in 15s intervals for faster loading of very long flights
 
