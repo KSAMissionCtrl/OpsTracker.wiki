@@ -1,4 +1,4 @@
-This page holds details on all the fields for all the databases used by the Operations Tracker
+This page holds details on all the fields for all the databases used by the Operations Tracker. All references to UT refer to the time in seconds from 0 epoch (9/13/16)
 
 # dbCatalog
 
@@ -18,20 +18,48 @@ This page holds details on all the fields for all the databases used by the Oper
 
 `ID` - a unique number, used only for the database record. Can be anything as long as it's unique  
 `DB` - the name of the database containing the craft information, minus the "db" prefix  
-`Vessel` - the printed name of the vessel to appear in the menu tree, can contain a single name or multiple names  
+`Vessel` - the printed name of the vessel to appear in the menu, can contain a single name or multiple names  
 `Type` - the name of a vessel description that corresponds to a PNG image file on the server, should match all in-game types (ship, probe, debris, etc)  
 `Desc` - a description of the vessel that will appear as pop-up text when the link is hovered over. Text is constrained to within the menu area so description can be verbose, but shorter is better   
-`SOI` - a string that tells the Flight Tracker what SOI the craft is in at what time
+`SOI` - a string that tells the Flight Tracker what SOI the craft is in at what time   
+`[MissionStartTime]` - the UT when the mission officially began, be that when an object was discovered, released from another vessel, or launched. If left blank the Vessel Details view will will attempt to be derived the launch time from the Launches table while the menu will derive the start time from the last SOI field entry   
+`[MissionEnd]` - a string that contains details on the termination of the mission. If it is not included, the menu will sort End mission times by the last SOI field entry   
+`[Patches]` - string containing information for 2-3 different patch types that can be displayed to the left of the vessel name in the Vessel Details view
+`[Related]` - string containing information for a craft that is related to this vessel, like a rover or lander or delivery vehicle  
+`[ImgTags]` - a semicolon delimited list of tag identifiers that would reference this vessel in flickr tag searches  
 
 **Vessel String:** `UT;Name[|next entry]`
 
-`UT` - the time in seconds from 0 epoch (UT) at which the vessel is to begin being referenced by this name (name changes for title of page comes from actual vessel DB)   
+`UT` - the time at which the vessel is to begin being referenced by this name in the menu (name changes for title of page comes from actual vessel DB)   
 `Name` - The name of the vessel to show up in the vessel menu  
 
 **SOI String:** `UT;Ref[|next entry]`
 
-`UT` - the time in seconds from 0 epoch (UT) at which the vessel is within this SOI reference   
+`UT` - the time at which the vessel is within this SOI reference   
 `Ref` - points to the unique planet or moon ID that identifies the SOI the vessel is within. A value of -1 moves vessel to the Inactive list. A value of -2 removes it from both Active & Inactive listings 
+
+**MissionEnd String:** `UTShow;UTEnd;Text`
+
+`UTShow` - the time at which the end mission details should be made visible to the user
+`UTEnd` - the time at which the mission came to an end
+`Text` - context for how the mission ended (Mission Terminated, Vessel Destroyed, Mission Successful, etc)
+
+**Patches String:** `ProgramName;PatchURL;PageURL|VesselName;PatchURL;PageURL[|MissionName;PatchURL]`
+
+`ProgramName` - the name of the program. Do not include "Program"  
+`PatchURL` - the full link to the patch image  
+`PageURL` - the full link to the page holding the program data  
+`VesselName` - the name of the vessel
+`PatchURL` - the full link to the patch image  
+`PageURL` - the full link to the page holding the vessel data  
+`[MissionName]` - the name of the mission assigned to this vessel  
+`[PatchURL]` - the full link to the patch image
+
+**Related String:** `DB;Name;Desc`
+
+`DB` - the database name of the vessel  
+`Name` - the displayed name of the vessel  
+`Desc` - the relationship between the two craft
 
 ## Planets Fields
 
@@ -207,7 +235,6 @@ All recordsets can be updated independently. If you add a record to Craft Data, 
 `LaunchDateTerm` - The text that will appear before the launch date UTC time (too many characters will cause text wrap)  
 `[launchDate]` - the date/time of the launch in VBScript date expression format: dd-mmm-yyyy hh:mm:ss (local time)  
 `Scrub` - whether this date will be invalidated by a scrubbed launch (True) or not (False). Consecutive scrubs okay  
-`[MissionEnd]` - a string that contains details on the termination of the mission (if included, must be included in every record)  
 `CraftName` - name of the craft to display at the top of the page. Anything placed in () will not be included in the tag name for loading flickr/website content  
 `CraftImg` - string of delimited values that points to one or more 525x380 images of the craft showing its current state (configuration, SOI)  
 `CraftDescTitle` - a short event description that will appear at the bottom of the craft image, at the top of the rollup text  
@@ -219,14 +246,6 @@ All recordsets can be updated independently. If you add a record to Craft Data, 
 `[ImgDataCode]` - either a formatted string that displays a dynamic map or pre-laid out static imagery, or HTML that displays whatever it is programmed to display  
 `[DistanceTraveled]` - the total (not change in) distance (in km) the spacecraft has traveled since launch  
 `[3DView]` - whether or not this craft at this state has a 3D sketchfab model that can be displayed. Holds the model URL embed reference number  
-`[Related]` - string containing information for a craft that is related to this vessel, like a rover or lander or delivery vehicle  
-`[Patches]` - string containing information for 2-3 different patch types that can be displayed to the left of the vessel name
-
-**MissionEnd String:** `UT;Date;Text`
-
-`UT` - the time from epoch 0 at which the mission comes to an end  
-`Date` - the date in dd-mmm-yyyy hh:mm:ss local time in which the mission comes to an end  
-`Text` - Context for how the mission ended (Mission Terminated, Vessel Destroyed, Mission Successful, etc)
 
 **CraftImg String:** `ImgNormal~ImgBurn~ImgThrust~ImgMap[|next item]`
 
@@ -267,23 +286,6 @@ Each image map should have a unique ID like `craftOverlayMap1`, `craftOverlayMap
 `Polar` - URL to the image of the polar (top-down) view for the orbit  
 `Top` - offset in pixels from the top of the content area to show the orbital information box  
 `Left` - offset in pixels from the left of the content area to show the orbital information box
-
-**Related String:** `DB;Name;Desc`
-
-`DB` - the database name of the vessel  
-`Name` - the displayed name of the vessel  
-`Desc` - the relationship between the two craft
-
-**Patches String:** `ProgramName;PatchURL;PageURL|VesselName;PatchURL;PageURL[|MissionName;PatchURL]`
-
-`ProgramName` - the name of the program. Do not include "Program"  
-`PatchURL` - the full link to the patch image  
-`PageURL` - the full link to the page holding the program data  
-`VesselName` - the name of the vessel
-`PatchURL` - the full link to the patch image  
-`PageURL` - the full link to the page holding the vessel data  
-`[MissionName]` - the name of the mission assigned to this vessel  
-`[PatchURL]` - the full link to the patch image
 
 ## Flight Data Fields
 
