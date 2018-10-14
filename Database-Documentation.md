@@ -1,4 +1,4 @@
-This page holds details on all the fields for all the databases used by the Operations Tracker. All references to UT refer to the time in seconds from 0 epoch (9/13/16)
+This page holds details on all the fields for all the databases used by the Operations Tracker. Unless otherwise specified, all references to UT refer to the time in seconds from 0 epoch (9/13/16)
 
 # dbCatalog
 
@@ -75,70 +75,17 @@ This page holds details on all the fields for all the databases used by the Oper
 `[UT]` - the time at which this timeline is visible to the user. Not including it means it is shown immediately  
 `Link` - the url for the twitter collection
 
-## Planets Fields
-
-`ID` - numerical identifier for the body, from 0-49  
-`Body` - the name of the body  
-`Gm` - the gravitational constant for this body, taken from KSPTOT's bodies.ini file  
-`Radius` - the radius of the body, in km, taken from KSPTOT's bodies.ini file  
-`SolarDay` - the length daytime for the body, in seconds, taken from the KSP Wiki  
-`RotPeriod`- the rotational period of the body, in seconds, taken from KSPTOT's bodies.ini file  
-`RotIni` - the amount the body is rotated at epoch 0, in degrees, taken from KSPTOT's bodies.ini file  
-`AllowPlot` - checked if this body is supported by KSP.Leaflet (everything except Jool, Kerbol and any custom bodies)  
-`SOI` - the radius of the body's Sphere of Influence in meters, taken from KSPTOT's bodies.ini file  
-`ObtPeriod` - the orbital period of the body in seconds, taken from KSPTOT's bodies.ini file  
-`Desc` - the description of the body, taken from the KSP Wiki  
-`Ap` - the apoapsis of the body in meters, taken from the KSP Wiki  
-`Pe` - the periapsis of the body in meters, taken from the KSP Wiki  
-`Ecc` - the eccentricity of the body, taken from the KSP Wiki  
-`Inc` - the inclination of the body in degrees, taken from the KSP Wiki  
-`ObtVel` - the range of orbital velocity speed in m/s, taken from the KSP Wiki  
-`Mass` - the mass of the body, taken from the KSP Wiki  
-`Density` - the density of the body, taken from the KSP Wiki  
-`SurfaceG` - the surface gravity of the body, taken from the KSP Wiki  
-`EscapeVel` - the speed in m/s needed to escape the body's gravity, taken from the KSP Wiki  
-`Image` - the image of the body to show in tooltips  
-`Atmo` - whether the body has atmosphere, and if so up to what height, taken from the KSP Wiki  
-`AtmoHeight` - the height of the atmosphere in km  
-`Moons` - a list of any moons in orbit around the body
-
-## Moons Fields
-
-`ID` - numerical identifier for the body, from 50+  
-`Body` - the name of the body  
-`Ref` - links them to the planet that they orbit  
-`Gm` - the gravitational constant for this body, taken from KSPTOT's bodies.ini file  
-`Radius` - the radius of the body, in km, taken from KSPTOT's bodies.ini file  
-`SolarDay` - the length daytime for the body, in seconds, taken from the KSP Wiki  
-`RotPeriod`- the rotational period of the body, in seconds, taken from KSPTOT's bodies.ini file  
-`RotIni` - the amount the body is rotated at epoch 0, in degrees, taken from KSPTOT's bodies.ini file  
-`AllowPlot` - checked if this body is supported by KSP.Leaflet (everything except Jool, Kerbol and any custom bodies)  
-`SOI` - the radius of the body's Sphere of Influence in meters, taken from KSPTOT's bodies.ini file  
-`ObtPeriod` - the orbital period of the body in seconds, taken from KSPTOT's bodies.ini file  
-`Desc` - the description of the body, taken from the KSP Wiki  
-`Ap` - the apoapsis of the body in meters, taken from the KSP Wiki  
-`Pe` - the periapsis of the body in meters, taken from the KSP Wiki  
-`Ecc` - the eccentricity of the body, taken from the KSP Wiki  
-`Inc` - the inclination of the body in degrees, taken from the KSP Wiki  
-`ObtVel` - the range of orbital velocity speed in m/s, taken from the KSP Wiki  
-`Mass` - the mass of the body, taken from the KSP Wiki  
-`Density` - the density of the body, taken from the KSP Wiki  
-`SurfaceG` - the surface gravity of the body, taken from the KSP Wiki  
-`EscapeVel` - the speed in m/s needed to escape the body's gravity, taken from the KSP Wiki  
-`Image` - the image of the body to show in tooltips  
-`Atmo` - whether the body has atmosphere, and if so up to what height, taken from the KSP Wiki  
-`AtmoHeight` - the height of the atmosphere in km  
-`Moons` - a list of any moons in orbit around the body
-`RAAN` - right ascension of the ascending node, taken from KSPTOT's bodies.ini file  
-`Arg` - argument of periapsis, taken from KSPTOT's bodies.ini file  
-`Mean` - mean anomaly, taken from KSPTOT's bodies.ini file  
-`SMA` - semi-major axis, taken from KSPTOT's bodies.ini file  
-`Color` - hexadecimal color value (without #) of the orbital plot line to display on the Surface Map
-
 ## Crew Fields
 
-`ID` - a unique number, used only for distinguishing records in the database
-`Kerbal` - the name of the kerbal's database record (see [db[Kerbal Name]](#dbkerbal-name))
+`Activation` - the UT at which the kerbal becomes a member of the KSA squad. Also has to be a unique identifier
+`Kerbal` - the name of the kerbal's database record (see [db[Kerbal Name]](#dbkerbal-name))  
+`Timeline` - the url of the twitter collection for this kerbal's tweets  
+`FullName` - the actual name of the kerbal  
+`BirthDate` - YYYY-MM-DD of the day the kerbal was born  
+`Speciality` - what the kerbal is best at  
+`Hobbies` - what the kerbal enjoys in spare time  
+`FamName` - the family name as a youngster before taking on the communal Kerman name  
+`Bio` - the history of the kerbal prior to joining the KSA
 
 ## Distance Fields - dst[craft id]toKerbin
 
@@ -155,27 +102,72 @@ The `Data` string is exported from KSPTOT graphical analysis tool into a CSV fil
 ## Distance Fields - dst[body name]toKerbin/Kerbol
 
 `UT` - the time since the beginning of the orbit that this distance is equal to  
-`Distance` - the distance in km from the craft to Kerbin at this UT
+`Distance` - the distance in km from the craft to Kerbin or Kerbol at this UT
 
 Can be imported straight to Access from a CSV generated by KSPTOT
+
+## Moons Fields
+
+`ID` - numerical identifier for the body, from 50+  
+`Body` - the name of the body  
+`Ref` - the number of the `ID` field that is assigned to the planet this moon orbits  
+`Mass` - the mass of the body, taken from the KSP Wiki  
+`Gm` - the gravitational constant for this body, taken from KSPTOT's bodies.ini file  
+`Radius` - the radius of the body, in km, taken from KSPTOT's bodies.ini file  
+`SolarDay` - the length daytime for the body, in seconds, taken from the KSP Wiki  
+`RotPeriod`- the rotational period of the body, in seconds, taken from KSPTOT's bodies.ini file  
+`RotIni` - the amount the body is rotated at epoch 0, in degrees, taken from KSPTOT's bodies.ini file  
+`SOI` - the radius of the body's Sphere of Influence in meters, taken from KSPTOT's bodies.ini file  
+`ObtPeriod` - the orbital period of the body in seconds, taken from KSPTOT's bodies.ini file  
+`Desc` - the description of the body, taken from the KSP Wiki  
+`Ap` - the apoapsis of the body in meters, taken from the KSP Wiki  
+`Pe` - the periapsis of the body in meters, taken from the KSP Wiki  
+`Ecc` - the eccentricity of the body, taken from the KSP Wiki  
+`Inc` - the inclination of the body in degrees, taken from the KSP Wiki  
+`ObtVel` - the range of orbital velocity speed in m/s, taken from the KSP Wiki  
+`Density` - the density of the body, taken from the KSP Wiki  
+`SurfaceG` - the surface gravity of the body, taken from the KSP Wiki  
+`EscapeVel` - the speed in m/s needed to escape the body's gravity, taken from the KSP Wiki  
+`[Image]` - the image of the body to show in tooltips. If left blank a placeholder is shown  
+`Atmo` - whether the body has atmosphere, and if so up to what height, taken from the KSP Wiki  
+`AtmoHeight` - the height of the atmosphere in km  
+`Moons` - a list of any moons in orbit around the body
+`TrueAnom` - true anomaly, taken from KSPTOT's bodies.ini file  
+`RAAN` - right ascension of the ascending node, taken from KSPTOT's bodies.ini file  
+`Arg` - argument of periapsis, taken from KSPTOT's bodies.ini file  
+`Color` - hexadecimal color value (without #) of the orbital plot line to display on the Surface Map  
+`SMA` - semi-major axis, taken from KSPTOT's bodies.ini file
 
 ## Parts Fields
 
 `Part` - a unique identifier for the part
 `HTML` - the description and stats for the part that will be inserted into the tooltip
 
-# dbEvents
+## Planets Fields
 
-Launches recordset contains a list of all future launches that will be displayed on the event clock
-Maneuvers recordset contains a list of all future maneuvers that will be displayed on the event clock
-
-## Events Fields
-
-`UT` - the time at which the data in this recordset should be displayed, in seconds since the start of the game  
-`CraftName` - the name of the craft that will be performing this event  
-`CraftLink` - link to the craft page  
-`[EventDate]` - date string in VBScript date format (dd-mmm-yyyy hh:mm:ss) for the time of the event (in local time!). If this is omitted the event clock will display a HOLD notification   
-`Desc` - text to include in the tooltip that will appear when the craft name is hovered over
+`ID` - numerical identifier for the body, from 0-49  
+`Body` - the name of the body  
+`Gm` - the gravitational constant for this body, taken from KSPTOT's bodies.ini file  
+`RotIni` - the amount the body is rotated at epoch 0, in degrees, taken from KSPTOT's bodies.ini file  
+`SolarDay` - the length daytime for the body, in seconds, taken from the KSP Wiki  
+`Radius` - the radius of the body, in km, taken from KSPTOT's bodies.ini file  
+`RotPeriod`- the rotational period of the body, in seconds, taken from KSPTOT's bodies.ini file  
+`SOI` - the radius of the body's Sphere of Influence in meters, taken from KSPTOT's bodies.ini file  
+`ObtPeriod` - the orbital period of the body in seconds, taken from KSPTOT's bodies.ini file  
+`Desc` - the description of the body, taken from the KSP Wiki  
+`Ap` - the apoapsis of the body in meters, taken from the KSP Wiki  
+`Pe` - the periapsis of the body in meters, taken from the KSP Wiki  
+`Ecc` - the eccentricity of the body, taken from the KSP Wiki  
+`Inc` - the inclination of the body in degrees, taken from the KSP Wiki  
+`ObtVel` - the range of orbital velocity speed in m/s, taken from the KSP Wiki  
+`Mass` - the mass of the body, taken from the KSP Wiki  
+`Density` - the density of the body, taken from the KSP Wiki  
+`SurfaceG` - the surface gravity of the body, taken from the KSP Wiki  
+`EscapeVel` - the speed in m/s needed to escape the body's gravity, taken from the KSP Wiki  
+`[Image]` - the image of the body to show in tooltips. If left empty a placeholder will be used  
+`Atmo` - whether the body has atmosphere, and if so up to what height, taken from the KSP Wiki  
+`AtmoHeight` - the height of the atmosphere in km  
+`Moons` - a list of any moons in orbit around the body
 
 # dbMaps
 
