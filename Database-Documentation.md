@@ -2,17 +2,17 @@ This page holds details on all the fields for all the databases used by the Oper
 
 # dbCatalog
 
-[Crafts recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#crafts-fields) contains data on crafts within certain SOIs.
+[Crafts recordset](https://github.com/Gaiiden/OpsTracker/wiki/Database-Documentation#crafts-fields) contains data on crafts within certain SOIs.
 
-[Crew recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#crew-fields) contains data on all the kerbals employed by the KSA.
+[Crew recordset](https://github.com/Gaiiden/OpsTracker/wiki/Database-Documentation#crew-fields) contains data on all the kerbals employed by the KSA.
 
-[Distance recordsets](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#distance-fields) contain pre-calculated values that the Flight Tracker uses to calculate solar output and signal delay. These recordsets come in two forms, one for planet-to-planet distances, which never change, and one for craft-to-planet distances, which change with craft orbital changes. A craft-to-planet database is used for when a craft is in orbit around Kerbol and needs to know the distance to Kerbin for signal delay. So it's always called dst[craft id]toKerbin. A craft in orbit around another body will just approximate with that body's distance from Kerbin or Kerbol and use a recordset named dst[body name]toKerbin/Kerbol.
+[Distance recordsets](https://github.com/Gaiiden/OpsTracker/wiki/Database-Documentation#distance-fields) contain pre-calculated values that the Flight Tracker uses to calculate solar output and signal delay. These recordsets come in two forms, one for planet-to-planet distances, which never change, and one for craft-to-planet distances, which change with craft orbital changes. A craft-to-planet database is used for when a craft is in orbit around Kerbol and needs to know the distance to Kerbin for signal delay. So it's always called dst[craft id]toKerbin. A craft in orbit around another body will just approximate with that body's distance from Kerbin or Kerbol and use a recordset named dst[body name]toKerbin/Kerbol.
 
-[Moons recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#moons-fields) contains all moons in the Kerbol system, each given a name and assigned a unique ID. Their reference field links them to the planet they orbit. Can include any additional moons, not just stock. This also contains all details needed for calculating orbital plots.
+[Moons recordset](https://github.com/Gaiiden/OpsTracker/wiki/Database-Documentation#moons-fields) contains all moons in the Kerbol system, each given a name and assigned a unique ID. Their reference field links them to the planet they orbit. Can include any additional moons, not just stock. This also contains all details needed for calculating orbital plots.
 
-[Parts recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#parts-fields) contains information to be used when displaying part details on craft images.
+[Parts recordset](https://github.com/Gaiiden/OpsTracker/wiki/Database-Documentation#parts-fields) contains information to be used when displaying part details on craft images.
 
-[Planets recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#planets-fields) contains all planets in the Kerbol system, each given a name and assigned a unique ID. Like moons there can be additional planets besides stock. This also contains all details needed for calculating orbital plots.
+[Planets recordset](https://github.com/Gaiiden/OpsTracker/wiki/Database-Documentation#planets-fields) contains all planets in the Kerbol system, each given a name and assigned a unique ID. Like moons there can be additional planets besides stock. This also contains all details needed for calculating orbital plots.
 
 ## Crafts Fields
 
@@ -221,15 +221,15 @@ These recordsets contain information that allows for the display of items on a d
 
 # db[Craft ID]
 
-[Ascent Data recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#ascent-data-fields) contains telemetry information for vessel ascent to orbit after launch. (usage not required)  
-[Craft Comms recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#craft-comms-fields) contains information on any communications equipment aboard.  
-[Craft Data recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#craft-data-fields) contains various general information about the vessel that is always displayed with every update.  
-[Craft Ports recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#craft-ports-fields) contains information on the status of any docking ports the craft has  
-[Craft Resources recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#craft-resources-fields) contains information on vessel resources, types and weight.  
-[Crew Manifest recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#crew-manifest-fields) contains information on any astronauts currently aboard.  
-[Flight Data recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#flight-data-fields) contains orbital information for when the craft is in space.  
-[Flightplan recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#flightplan-fields) contains maneuver node data that can be displayed on the dynamic map if it occurs along the rendered orbit (usage not required)  
-[Launch Times recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#launch-times-fields) contains information on the timeline leading up to launch, including any scrubs or rescheduling
+[Ascent Data recordset](https://github.com/Gaiiden/OpsTracker/wiki/Database-Documentation#ascent-data-fields) contains telemetry information for vessel ascent to orbit after launch. (usage not required)  
+[Craft Comms recordset](https://github.com/Gaiiden/OpsTracker/wiki/Database-Documentation#craft-comms-fields) contains information on any communications equipment aboard.  
+[Craft Data recordset](https://github.com/Gaiiden/OpsTracker/wiki/Database-Documentation#craft-data-fields) contains various general information about the vessel that is always displayed with every update.  
+[Craft Ports recordset](https://github.com/Gaiiden/OpsTracker/wiki/Database-Documentation#craft-ports-fields) contains information on the status of any docking ports the craft has  
+[Craft Resources recordset](https://github.com/Gaiiden/OpsTracker/wiki/Database-Documentation#craft-resources-fields) contains information on vessel resources, types and weight.  
+[Crew Manifest recordset](https://github.com/Gaiiden/OpsTracker/wiki/Database-Documentation#crew-manifest-fields) contains information on any astronauts currently aboard.  
+[Flight Data recordset](https://github.com/Gaiiden/OpsTracker/wiki/Database-Documentation#flight-data-fields) contains orbital information for when the craft is in space.  
+[Flightplan recordset](https://github.com/Gaiiden/OpsTracker/wiki/Database-Documentation#flightplan-fields) contains maneuver node data that can be displayed on the dynamic map if it occurs along the rendered orbit (usage not required)  
+[Launch Times recordset](https://github.com/Gaiiden/OpsTracker/wiki/Database-Documentation#launch-times-fields) contains information on the timeline leading up to launch, including any scrubs or rescheduling
 
 All recordsets can be updated independently. If you add a record to Craft Data, you do not have to add a corresponding UT record to all the other recordsets
 
@@ -300,7 +300,7 @@ First record should contain the launch UT and initial values for all fields. DO 
 `ImgThrust` - the URL of the thrusters on image overlay or `null`  
 `ImgMap` - the image map overlay that contains part information about the craft or `null`
 
-Each image map should have a unique ID like `craftOverlayMap1`, `craftOverlayMap2`, etc. In order to fill in a part from the [Parts recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#parts-fields), the name of the part in the `title` attribute of the `area` tag must start with a `&`
+Each image map should have a unique ID like `craftOverlayMap1`, `craftOverlayMap2`, etc. In order to fill in a part from the [Parts recordset](https://github.com/Gaiiden/OpsTracker/wiki/Database-Documentation#parts-fields), the name of the part in the `title` attribute of the `area` tag must start with a `&`
 
 **Content String - Prelaunch/Ascent:** `@Lat|Lng|Text[|Alt]`
 
@@ -371,7 +371,7 @@ Each image map should have a unique ID like `craftOverlayMap1`, `craftOverlayMap
 ## Flight Data Fields
 
 `UT` - the time at which this change occurs  
-`[Rendezvous]` - the DB name of the craft that you want to render an orbit for at the same time, will suppress rendering of any `PlannedObt` data in the [Flightplan recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#flightplan-fields) for the same time period   
+`[Rendezvous]` - the DB name of the craft that you want to render an orbit for at the same time, will suppress rendering of any `PlannedObt` data in the [Flightplan recordset](https://github.com/Gaiiden/OpsTracker/wiki/Database-Documentation#flightplan-fields) for the same time period   
 `Avg Velocity` - the average velocity (calculated from Ap/Pe velocities) of the craft along *current trajectory* (i.e. hyperbolic)  
 `VelocityPe` - the speed of the craft at lowest point along current trajectory  
 `VelocityAp` - the speed of the craft at highest point along current trajectory  
@@ -398,7 +398,7 @@ NOTE: fields can be text, but there should be NO commas included in any of these
 `Radial` - m/s movement along the radial vector  
 `Total` - total amount of delta-v required for maneuver  
 `Data` - string of delimited data that contains spacecraft telemetry for each second of the maneuver  
-`[PlannedObt]` - string of delimited data that contains the planned orbital properties of the completed maneuver. If used, this will not show the orbit when `Rendevous` in the [Flight Data recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#flight-data-fields) has a craft assigned, as that craft's orbital plot will be what the current maneuver is aiming for  
+`[PlannedObt]` - string of delimited data that contains the planned orbital properties of the completed maneuver. If used, this will not show the orbit when `Rendevous` in the [Flight Data recordset](https://github.com/Gaiiden/OpsTracker/wiki/Database-Documentation#flight-data-fields) has a craft assigned, as that craft's orbital plot will be what the current maneuver is aiming for  
 `Thrusters` - whether the thrusters are active for this maneuver  
 `Engines` - whether the engines are active for this maneuver
 
@@ -443,10 +443,10 @@ The final entry in the recordset is the actual launch time.
 
 # db[Kerbal Name]
 
-[Background recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#background-fields) contains personal history information for the kerbal  
-[Kerbal Stats recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#kerbal-stats-fields) contains information about the kerbal's service history and current assignment  
-[Mission recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#missions-fields) contains links to previous missions (that have been written up and posted online)  
-[Ribbons recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#ribbons-fields) contains all ribbons awarded via Final Frontier. Ribbons do not have to be awarded upon initial recordset creation
+[Background recordset](https://github.com/Gaiiden/OpsTracker/wiki/Database-Documentation#background-fields) contains personal history information for the kerbal  
+[Kerbal Stats recordset](https://github.com/Gaiiden/OpsTracker/wiki/Database-Documentation#kerbal-stats-fields) contains information about the kerbal's service history and current assignment  
+[Mission recordset](https://github.com/Gaiiden/OpsTracker/wiki/Database-Documentation#missions-fields) contains links to previous missions (that have been written up and posted online)  
+[Ribbons recordset](https://github.com/Gaiiden/OpsTracker/wiki/Database-Documentation#ribbons-fields) contains all ribbons awarded via Final Frontier. Ribbons do not have to be awarded upon initial recordset creation
 
 All recordsets can be updated independently.
 
