@@ -175,7 +175,7 @@ These recordsets contain information that allows for the display of items on a d
 
 ## Fields
 
-`UT` - the time at which the data in this recordset should be displayed, in seconds since the start of the game  
+`UT` - the time at which the data in this recordset should be displayed  
 `[Flags]` - string of data that contains all flags to be displayed  
 `[POI]` - string of data that contains all points of interest to be displayed  
 `[Anomalies]` - string of data that contains all anomalies to be displayed  
@@ -185,41 +185,38 @@ These recordsets contain information that allows for the display of items on a d
 `[Relief]` - if checked, the dynamic map will allow the user to see terrain data of the body, and the elevation data will show in the Info control  
 `[Slope]` - if checked, the dynamic map will allow the user to see slope data of the body, and the slope data will show in the Info control  
 `[Biome]` - if checked, the dynamic map will allow the user to see biome data of the body, and the current biome will show in the Info control  
-`[KSC]`- contains image map data for the KSC flags map, only required for Kerbin's map recordset. ID for the image must be `kscflagsimg` with a style of `z-index: 0; display: none;` and the map name should be `kscmap`
-
-if `Map` is always unchecked in the dbBodies entry, no map layers need to be selected. Otherwise at least one must be.
 
 **Flags String:** `Lat;Lon;Alt;Title;Crew;Plaque;Placed;Link;LinkText[|next item]`
 
 `Lat` - latitude of the flag's position (can be taken from the flag's VESSEL{} in the SFS file)  
-`Lng` - longitude (same as above) - if greater than 180 it should be subtracted by 359 before entered into this field  
+`Lng` - longitude (same as above) - if greater than 180 it should be subtracted by 360 before entered into this field  
 `Alt` - altitude, in meters (can also be taken from the flag's VESSEL{} in the SFS file)  
 `Title` - the name given to the flag (can also be taken from the flag's VESSEL{} in the SFS file)  
 `Crew` - who was involved in the mission that planted the flag (or just the kerbal who planted it - can be taken from the flag's VESSEL{} in the SFS file)  
 `Plaque` - the inscription on the flag (can also be taken from the flag's VESSEL{} in the SFS file)  
-`Placed` - the real world date the flag was placed on  
-`Link` - a link to whatever expanded material you have involving the flag's placement (like a mission report)  
+`Placed` - the UT the flag was placed on  
+`Link` - a link to whatever expanded material involving the flag's placement (like a mission report)  
 `LinkText` - the text that will be hyperlinked  
 
 **POI String:** `Lat;Lon;Alt;Title;Desc[|next item]`
 
 `Lat` - latitude of the POI position  
-`Lng` - longitude (same as above) - if greater than 180 it should be subtracted by 359 before entered into this field
-Alt - altitude, in meters  
+`Lng` - longitude (same as above) - if greater than 180 it should be subtracted by 360 before entered into this field  
+`Alt` - altitude, in meters  
 `Title` - the name given to the POI. If a hyperlink is used, be sure to wrap in single quotes  
 `[Desc]` - a description of the item being labeled, if left out it should be 'null'  
 
 **Anomalies String:** `Lat;Lon;Alt;Title[|next item]`
 
 `Lat` - latitude of the anomaly position  
-`Lng` - longitude (same as above) - if greater than 180 it should be subtracted by 359 before entered into this field
-Alt - altitude, in meters  
+`Lng` - longitude (same as above) - if greater than 180 it should be subtracted by 360 before entered into this field  
+`Alt` - altitude, in meters  
 `[Title]` - the name given to the anomaly, if left out it should be 'null'. If a hyperlink is used, be sure to wrap in single quotes  
 
 **Labels String:** `Lat;Lon;Title[|next item]`
 
 `Lat` - latitude of the label position  
-`Lng` - longitude (same as above) - if greater than 180 it should be subtracted by 359 before entered into this field  
+`Lng` - longitude (same as above) - if greater than 180 it should be subtracted by 360 before entered into this field  
 `Title` - what is displayed for the label. If a hyperlink is used, be sure to wrap in single quotes  
 
 # db[Craft ID]
