@@ -27,6 +27,9 @@ This page holds details on all the fields for all the databases used by the Oper
 `[Patches]` - string containing information for 2-3 different patch types that can be displayed to the left of the vessel name in the Vessel Details view
 `[Related]` - string containing information for a craft that is related to this vessel, like a rover or lander or delivery vehicle  
 `[ImgTags]` - a semicolon delimited list of tag identifiers that would reference this vessel in flickr tag searches  
+`[SiteTags]` - a semicolon delimited list of tag identifiers that would reference this vessel in KSA website searches  
+`[AddlRes]` - a string containing external link information for the vessel  
+`[Timeline]` - a string with information on a twitter timeline that contains tweets specifically for this vessel
 
 **Vessel String:** `UT;Name[|next entry]`
 
@@ -60,6 +63,17 @@ This page holds details on all the fields for all the databases used by the Oper
 `DB` - the database name of the vessel  
 `Name` - the displayed name of the vessel  
 `Desc` - the relationship between the two craft
+
+**AddlRes String:** `UT;Desc;Link[|next entry]`
+
+`UT` - the time this resource should be available to the user  
+`Desc` - description of the resource that will appear over the icon in a popup  
+`Link` - url link to the resource
+
+**Timeline String:** `UT;Link`
+
+`[UT]` - the time at which this timeline is visible to the user. Not including it means it is shown immediately  
+`Link` - the url for the twitter collection
 
 ## Planets Fields
 
