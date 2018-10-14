@@ -221,94 +221,17 @@ These recordsets contain information that allows for the display of items on a d
 
 # db[Craft ID]
 
-[Craft Data recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#craft-data-fields) contains various general information about the vessel that is always displayed with every update.  
-[Craft Resources recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#craft-resources-fields) contains information on vessel resources, types and weight.  
-[Craft Ports recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#craft-ports-fields) contains information on the status of any docking ports the craft has  
-[Flight Data recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#flight-data-fields) contains orbital information for when the craft is in space.  
-[Crew Manifest recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#crew-manifest-fields) contains information on any astronauts currently aboard.  
-[Craft Comms recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#craft-comms-fields) contains information on any communications equipment aboard.  
 [Ascent Data recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#ascent-data-fields) contains telemetry information for vessel ascent to orbit after launch. (usage not required)  
-[Flightplan recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#flightplan-fields) contains maneuver node data that can be displayed on the dynamic map if it occurs along the rendered orbit (usage not required)
+[Craft Comms recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#craft-comms-fields) contains information on any communications equipment aboard.  
+[Craft Data recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#craft-data-fields) contains various general information about the vessel that is always displayed with every update.  
+[Craft Ports recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#craft-ports-fields) contains information on the status of any docking ports the craft has  
+[Craft Resources recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#craft-resources-fields) contains information on vessel resources, types and weight.  
+[Crew Manifest recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#crew-manifest-fields) contains information on any astronauts currently aboard.  
+[Flight Data recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#flight-data-fields) contains orbital information for when the craft is in space.  
+[Flightplan recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#flightplan-fields) contains maneuver node data that can be displayed on the dynamic map if it occurs along the rendered orbit (usage not required)  
+Launch Times recordset contains information on the timeline leading up to launch, including any scrubs or rescheduling
 
 All recordsets can be updated independently. If you add a record to Craft Data, you do not have to add a corresponding UT record to all the other recordsets
-
-## Craft Data Fields
-
-`ID` - the time in seconds from 0 epoch at which this update occurs (UT)  
-`LaunchDateTerm` - The text that will appear before the launch date UTC time (too many characters will cause text wrap)  
-`[launchDate]` - the date/time of the launch in VBScript date expression format: dd-mmm-yyyy hh:mm:ss (local time)  
-`Scrub` - whether this date will be invalidated by a scrubbed launch (True) or not (False). Consecutive scrubs okay  
-`CraftName` - name of the craft to display at the top of the page. Anything placed in () will not be included in the tag name for loading flickr/website content  
-`CraftImg` - string of delimited values that points to one or more 525x380 images of the craft showing its current state (configuration, SOI)  
-`CraftDescTitle` - a short event description that will appear at the bottom of the craft image, at the top of the rollup text  
-`CraftDescContent` - HTML code to fill in the rollup text box that appears when user hovers over the craft image  
-`LaunchDateUTC` - the text that will appear for craft launch time, given in UTC with format mm/dd/yy @ hh:mm:ss  
-`LastUpdate` - the text that will appear for most recent update, given in UTC with format mm/dd/yy @ hh:mm  
-`[MissionReport]` - a string linking to the mission report (will only show if included in record)  
-`[NextEventTitle]` - text that appears with the Scheduled Event list option if a future event is scheduled. Only shown if this record is a current event  
-`[ImgDataCode]` - either a formatted string that displays a dynamic map or pre-laid out static imagery, or HTML that displays whatever it is programmed to display  
-`[DistanceTraveled]` - the total (not change in) distance (in km) the spacecraft has traveled since launch  
-`[3DView]` - whether or not this craft at this state has a 3D sketchfab model that can be displayed. Holds the model URL embed reference number  
-
-**CraftImg String:** `ImgNormal~ImgBurn~ImgThrust~ImgMap[|next item]`
-
-`ImgNormal` - the URL of the base image with engine/thrusters off  
-`ImgBurn` - the URL of the engine on image overlay or `null`  
-`ImgThrust` - the URL of the thrusters on image overlay or `null`  
-`ImgMap` - the image map overlay that contains extra information about the craft or `null`
-
-Each image map should have a unique ID like `craftOverlayMap1`, `craftOverlayMap2`, etc. In order to fill in a part from the [Parts recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#parts-fields), the the name of the part in the `title` attribute of the `area` tag must start with a `&`
-
-**MissionReport String:** `Title;URL`
-
-`UT` - the time at which the mission report should be shown  
-`Title` - the title of the mission report to display in the link tooltip  
-`URL` - the link to the mission report
-
-**ImgDataCode String - Prelaunch/Ascent:** `@Lat|Lng|Text[|Alt]`
-
-`Lat` - the latitude of the launch site  
-`Lng` - the longitude of the launch site  
-`Text` - the name of the launch site or a position update   
-`Alt' - the current altitude of the vessel in km
-
-**ImgDataCode String - Video Ascent:** `~MP4|Webm|Ogg`
-
-`MP4` - the size of the MP4 video, in MB  
-`Webm` - the size of the Webm video, in MB  
-`Ogg` - the size of the ogg video, in MB
-
-**ImgDataCode String - Orbital, Dynamic Map:** `!Ecliptic|Polar`
-
-`Ecliptic`- URL to the image of the ecliptic (side) view for the orbit  
-`Polar` - URL to the image of the polar (top-down) view for the orbit OR caption to use for the first image if only one orbital diagram needed
-
-**ImgDataCode String - Orbital, Static Only:** `!Ecliptic|Polar[Top,Left]`
-
-`Ecliptic`- URL to the image of the ecliptic (side) view for the orbit  
-`Polar` - URL to the image of the polar (top-down) view for the orbit  
-`Top` - offset in pixels from the top of the content area to show the orbital information box  
-`Left` - offset in pixels from the left of the content area to show the orbital information box
-
-## Flight Data Fields
-
-`ID` - the time in seconds from 0 epoch at which this change occurs (UT)  
-`[Rendezvous]` - the DB name of the craft that you want to render an orbit for at the same time, will suppress rendering of any `PlannedObt` data in the [Flightplan recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#flightplan-fields) for the same time period   
-`Avg Velocity` - the average velocity (calculated from Ap/Pe velocities) of the craft along *current trajectory* (i.e. hyperbolic)  
-`VelocityPe` - the speed of the craft at lowest point along current trajectory  
-`VelocityAp` - the speed of the craft at highest point along current trajectory  
-`Periapsis` - the altitude, in km, of lowest point along current trajectory  
-`Apoapsis` - the altitude, in km, of highest point along current trajectory  
-`Eccentricity` - eccentricity value of the current trajectory  
-`inclination` - inclination value of the current trajectory in degrees  
-`Orbital Period` - number of seconds to complete one orbit. If the orbit is hyperbolic, it should contain the UT of when the vessel will exit the current SOI, as a negative value  
-`SMA`  - semi-major axis of the current trajectory  
-`RAAN` - right ascension of ascending node of the current trajectory  
-`Arg` - argument of periapsis of the current trajectory  
-`Mean` - mean anomaly of the current trajectory  
-`Eph` - UT at which the previous Keplerian properties are valid. Not to be confused with the ID, which is the UT of the update
-
-NOTE: fields can be text, but there should be NO commas included in any of these values. Numbers will be formatted via ASP/JS
 
 ## Ascent Data Fields
 
@@ -347,20 +270,66 @@ First record should contain the launch UT and initial values for all fields. DO 
 
 *currently not implemented
 
-## Crew Manifest Fields
+## Craft Comms Fields
 
-`ID` - the time in seconds from 0 epoch at which this change occurs (UT)  
-`Crew` - string containing information for all crew members aboard at this time
+`UT` - the time at which this change occurs  
+`Connection` - Whether this craft has a connection to KSC at this time. If so, signal delay will be calculated  
+`Comms` - string containing information of all the communications arrays aboard the craft at this time
 
-**Crew String:** `Name;Roster;Boarded[|next entry]`
+**Comms String:** `Type;Desc[|next entry]`
 
-`Name` - the name of the kerbal, like "Jeb" or "Jebediah Kerman" or "Commander Jeb Kerman"  
-`Roster` - the database name of the kerbal's Crew Roster  
-`Boarded` - the date at which the kerbal boarded the vessel in dd-mmm-yyyy
+`Type` - either "omni" or "dish" to show the appropriate icon  
+`Desc` - what will show up in the tooltip for the icon image
+
+## Craft Data Fields
+
+`UT` - the time at which this update occurs  
+`MissionStartTerm` - The text that will appear before the mission start UTC time (too many characters will cause text wrap)  
+`CraftName` - name of the craft to display at the top of the page. Anything placed in () will not be included in the tag name for loading flickr/website content  
+`CraftImg` - string of delimited values that points to one or more 650x400 images of the craft showing its current state (configuration, SOI)  
+`CraftDescTitle` - a short event description that will appear at the bottom of the craft image, and at the top of the full description dialog box  
+`CraftDescContent` - HTML code to fill in the dialog box that appears when user clicks the craft description title  
+`[NextEventTitle]` - text that appears with the Scheduled Event list option if a future event is scheduled. Only shown if this record is a current event  
+`[Content]` - either a formatted string that displays a dynamic map or pre-laid out static imagery, or HTML that displays whatever it is programmed to display  
+`[DistanceTraveled]` - the total (not change in) distance (in km) the spacecraft has traveled since launch  
+
+**CraftImg String:** `ImgNormal~ImgBurn~ImgThrust~ImgMap[|next item]`
+
+`ImgNormal` - the URL of the base image with engine/thrusters off  
+`ImgBurn` - the URL of the engine on image overlay or `null`  
+`ImgThrust` - the URL of the thrusters on image overlay or `null`  
+`ImgMap` - the image map overlay that contains part information about the craft or `null`
+
+Each image map should have a unique ID like `craftOverlayMap1`, `craftOverlayMap2`, etc. In order to fill in a part from the [Parts recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#parts-fields), the name of the part in the `title` attribute of the `area` tag must start with a `&`
+
+**Content String - Prelaunch/Ascent:** `@Lat|Lng|Text[|Alt]`
+
+`Lat` - the latitude of the launch site  
+`Lng` - the longitude of the launch site  
+`Text` - the name of the launch site or a position update   
+`Alt` - the current altitude of the vessel in km
+
+**Content String - Video Ascent:** `~MP4|Webm|Ogg`
+
+`MP4` - the size of the MP4 video, in MB  
+`Webm` - the size of the Webm video, in MB  
+`Ogg` - the size of the ogg video, in MB
+
+**Content String - Orbital, Dynamic Map:** `!Ecliptic|Polar`
+
+`Ecliptic`- URL to the image of the ecliptic (side) view for the orbit  
+`Polar` - URL to the image of the polar (top-down) view for the orbit OR caption to use for the first image if only one orbital diagram needed
+
+**Content String - Orbital, Static Only:** `!Ecliptic|Polar[Top,Left]`
+
+`Ecliptic`- URL to the image of the ecliptic (side) view for the orbit  
+`Polar` - URL to the image of the polar (top-down) view for the orbit  
+`Top` - offset in pixels from the top of the content area to show the orbital information box  
+`Left` - offset in pixels from the left of the content area to show the orbital information box
 
 ## Craft Ports Fields
 
-`ID` - the time in seconds from 0 epoch at which this change occurs (UT)  
+`UT` - the time at which this change occurs  
 `Ports` - string containing information on the docking ports for the vessel
 
 **Ports String:** `PortName;DB;CraftName[|next entry]`
@@ -371,16 +340,16 @@ First record should contain the launch UT and initial values for all fields. DO 
 
 ## Craft Resources Fields
 
-`ID` - the time in seconds from 0 epoch at which this change occurs (UT)  
+`UT` - the time at which this change occurs  
 `DeltaV` - the total amount of delta-v remaining for the craft, in km/s  
 `TotalMass` - the mass of the entire craft, including resources, in tonnes  
 `ResourceMass` - the mass of all resources aboard the ship that have it, in tonnes  
 `MaxSolarOutput` - allows for dynamic calculation of maximum solar output. Take into consideration fixed panels can't all point towards the sun at the same time  
 `Resources` - string containing information of all the resources aboard the craft at this time
 
-**MaxSolarOutput String:** `ECxPanelNum[:next entry]`
+**MaxSolarOutput String:** `EC;PanelNum[:next entry]`
 
-`EC` - the max output around kerbin  
+`EC` - the max output around Kerbin  
 `PanelNum` - the number of panels that produce this output
 
 **Resources String:** `Name;Desc[|next entry]`
@@ -388,20 +357,40 @@ First record should contain the launch UT and initial values for all fields. DO 
 `Name` - the name of the resource, like "ElectricCharge", which will also correspond to the image file that holds its resource icon  
 `Desc` - what will show up in the tooltip for the resource icon image
 
-## Craft Comms Fields
+## Crew Manifest Fields
 
-`ID` - the time in seconds from 0 epoch at which this change occurs (UT)  
-`Connection` - Whether this craft has a connection to KSC at this time. If so, signal delay will be calculated  
-`Comms` - string containing information of all the communications arrays aboard the craft at this time
+`UT` - the time in seconds at which this change occurs  
+`Crew` - string containing information for all crew members aboard at this time
 
-**Comms String:** `Type;Desc[|next entry]`
+**Crew String:** `Name;Roster;Boarded[|next entry]`
 
-`Type` - either "omni" or "dish" to show the appropriate icon  
-`Desc` - what will show up in the tooltip for the icon image
+`Name` - the name of the kerbal, like "Jeb" or "Jebediah Kerman" or "Commander Jeb Kerman"  
+`Roster` - the database name of the kerbal's Crew Roster  
+`Boarded` - the UT at which the kerbal boarded the vessel
+
+## Flight Data Fields
+
+`UT` - the time at which this change occurs  
+`[Rendezvous]` - the DB name of the craft that you want to render an orbit for at the same time, will suppress rendering of any `PlannedObt` data in the [Flightplan recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#flightplan-fields) for the same time period   
+`Avg Velocity` - the average velocity (calculated from Ap/Pe velocities) of the craft along *current trajectory* (i.e. hyperbolic)  
+`VelocityPe` - the speed of the craft at lowest point along current trajectory  
+`VelocityAp` - the speed of the craft at highest point along current trajectory  
+`Periapsis` - the altitude, in km, of lowest point along current trajectory  
+`Apoapsis` - the altitude, in km, of highest point along current trajectory  
+`Orbital Period` - number of seconds to complete one orbit. If the orbit is hyperbolic, it should contain the UT of when the vessel will exit the current SOI, as a negative value  
+`Eph` - UT at which the previous Keplerian properties are valid. Not to be confused with the the UT of the update  
+`SMA` - semi-major axis of the current trajectory  
+`Eccentricity` - eccentricity value of the current trajectory  
+`inclination` - inclination value of the current trajectory in degrees  
+`RAAN` - right ascension of ascending node of the current trajectory  
+`Arg` - argument of periapsis of the current trajectory  
+`TrueAnom` - true anomaly of the current trajectory  
+
+NOTE: fields can be text, but there should be NO commas included in any of these values. Numbers will be formatted via ASP/JS
 
 ## Flightplan Fields
 
-`UT` - the time in seconds from 0 epoch at which this maneuver should be visible on the map  
+`UT` - the time at which this maneuver should be visible on the map  
 `ExecuteUT` - the time in seconds from 0 epoch at which this maneuver node occurs  
 `EndUT` - the time in seconds from 0 epoch at which this maneuver node ends (actual, not planned)  
 `Prograde` - m/s movement along the prograde vector  
