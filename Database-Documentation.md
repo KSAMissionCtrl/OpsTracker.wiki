@@ -229,7 +229,7 @@ These recordsets contain information that allows for the display of items on a d
 [Crew Manifest recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#crew-manifest-fields) contains information on any astronauts currently aboard.  
 [Flight Data recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#flight-data-fields) contains orbital information for when the craft is in space.  
 [Flightplan recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#flightplan-fields) contains maneuver node data that can be displayed on the dynamic map if it occurs along the rendered orbit (usage not required)  
-Launch Times recordset contains information on the timeline leading up to launch, including any scrubs or rescheduling
+[Launch Times recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#launch-times-fields) contains information on the timeline leading up to launch, including any scrubs or rescheduling
 
 All recordsets can be updated independently. If you add a record to Craft Data, you do not have to add a corresponding UT record to all the other recordsets
 
@@ -434,6 +434,13 @@ NOTE: fields can be text, but there should be NO commas included in any of these
 `Mean` - current mean anomaly, in degrees  
 `Eph` - the epoch this orbital data is valid
 
+## Launch Times Fields
+
+`UT` - the time at which this change occurs  
+`[LaunchTime]` - the UT at which the planned launch is to occur. If left blank, this will denote a delay in the launch schedule
+
+The final entry in the recordset is the actual launch time.
+
 # db[Kerbal Name]
 
 [Background recordset](https://github.com/Gaiiden/FlightTracker/wiki/Database-Documentation#background-fields) contains personal history information for the kerbal  
@@ -445,40 +452,36 @@ All recordsets can be updated independently.
 
 ## Background Fields
 
-`UT` - the time in seconds from 0 epoch at which this change occurs  
-`BirthDate` - date on which the kerbal was born, in dd-mmm-yyyy  
-`FamName` - the family name of the kerbal (in KSA fiction, all adult kerbals share the same surname as the first global Presider to show unity)  
-`Specialty` - a skill that this kerbal is known most for  
-`Hobbies` - activities that this kerbal engages in most often  
-`Bio` - personal history of the kerbal  
+`UT` - the time at which this change occurs  
 `History` - summary of service record for kerbal
 
 ## Kerbal Stats Fields
 
-`UT` - the time in seconds from 0 epoch at which this change occurs  
+`UT` - the time at which this change occurs  
 `Rank` - the rank of the astronaut, which will appear before their name in the Header  
-`Name` - the first name of the astronaut, Kerman is automatially appended  
-`Image` - the URL to the 360x543 image of the kerbal  
-`Activation` - the date at which the kerbal was hired into service, any format acceptable  
-`Dockings` - the number of dockings performed by the kerbal as reported by Final Frontier  
+`Image` - the URL to the 498x600 image of the kerbal  
+`Science` - the amount of science points accrued so far  
+`Distance` - how far the kerbal has traveled so far, in km  
+`[Dockings]` - the number of dockings performed by the kerbal as reported by Final Frontier. Can be left out for non-pilots  
 `TMD` - Total Mission Days as reported by Final Frontier  
-`TMDS` - Total Mission Days in Space, the amount of time spent above Kerbin's atmosphere   
 `TEVA` - Total EVA time, as reported by Final Frontier  
 `Status` - Plain text label for use in sorting crew in menu  
-`Mission` - Plain text label for use in sorting crew in menu  
+`[Assignment]` - Plain text label for use in sorting crew in menu  
+`MissionStart` - the time in UT that the mission begins to show a countdown or MET
 `[StatusHTML]` - tooltip text that can appear for Status elaboration, can include HTML  
 `[MissionHTML]` - tooltip text that can appear for Mission elaboration, can include HTML  
-`MissionStart` - the time in dd-mmm-yyyy hh:mm:ss that the mission begins to show a countdown or MET
+`[Vessel]` - the db identifier for the vessel that this kerbal will be performing a mission on
 
 ## Missions Fields
 
-`UT` - the time in seconds from 0 epoch at which this change occurs  
+`UT` - the time at which this mission becomes visible in the mission list  
 `Link` - URL to the mission report  
 `Title` - text to appear in drop-down box  
 
 ## Ribbons Fields
 
-`UT` - the time in seconds from 0 epoch at which this change occurs  
+`UT` - the time at which this ribbon becomes visible  
 `Ribbon` - the name of a ribbon that corresponds to a PNG image file on the server  
 `Title` - the text that will appear when the ribbon image is hovered over  
-`[Override]` - the UT at which this ribbon is superseded by another, meaning it will no longer be shown after this time
+`Desc` - text detailing the ribbon's meaning that appears under the title  
+`[Override]` - the UT at which this ribbon is superseded by another, meaning it will no longer be shown after this time unless the user makes it visible
