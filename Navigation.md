@@ -6,6 +6,6 @@ Located in the upper-right is the menu from which all current, past and support 
 
 # Filters
 
-Filters can be accessed with a link at the top of the Operations Menu and let you control the menu contents for active vessels and crew. The **Active Vessels** filters help to declutter the menu by showing or hiding various types of vessel from the menu depending on whether their type is selected or not. If there are no active vessels of a certain type, that option will be disabled. The **Crew Roster** filters serve a different purpose and re-sort the entire crew roster according to the option that is selected. If you are looking at the Full Roster while doing this, that will be re-sorted as well upon selection of a new filter.
+Filters can be accessed with a link at the top of the Operations Menu and let you control the menu contents for active/inactive vessels and crew. The **Active Vessels** filters help to declutter the menu by showing or hiding various types of vessel from the menu depending on whether their type is selected or not. If there are no active vessels of a certain type, that option will be disabled. If enough vessel types are removed that none are visible under a certain body, that body will also be removed (except Kerbol). The **Inactive Vessels** and **Crew Roster** filters serve a different purpose and re-sort the entire menu section according to the option that is selected. If you are looking at the Full Roster while doing this for crew, that will be re-sorted as well upon selection of a new filter.
 
 ![](https://i.imgur.com/05BnhgJ.png)
