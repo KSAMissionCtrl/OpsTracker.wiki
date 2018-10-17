@@ -1,6 +1,6 @@
 # Full Roster View
 
-Under the Crew Roster section of the [Operations Menu](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Navigation#the-operations-menu) the first entry will always be a selection for the full roster to be displayed, which will load every crew member into the content area, sorted in the same manner as the current filter selection for the menu. Hovering over the crew images will bring up tooltips for each and clicking on the image will bring you to their details page.
+Under the Crew Roster section of the [Operations Menu](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Navigation#the-operations-menu) the first entry will always be a selection for the full roster to be displayed, which will load every crew member into the content area, sorted in the same manner as the current filter selection for the menu. Hovering over the crew images will bring up tooltips for each and clicking on the image will bring you to their details page. Sorting the crew menu while this view is selected will also resort the images in real time to match the new category being filtered.
 
 # Crew Details
 
