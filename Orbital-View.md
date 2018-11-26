@@ -6,9 +6,9 @@ When you click on a body (planet or moon) in the [Operations Menu](https://githu
 
 First, in order to affect the 3D figure it must be the active control, which means in some cases (like after changing a check box selection) you will have to click anywhere on it to give it focus. After that, you can do any of the following actions:
 
-* **Zoom** - Using the mouse wheel, the figure will zoom in on the location of the cursor
-* **Pan** - clicking the mouse wheel and dragging will move the camera around the 3D space
-* **Rotate** - clicking and holding the left or right mouse button will allow you to rotate the view about the current center of focus, which was last defined by a zoom or pan action. The rotation will continue if the mouse button is released while the mouse it still in motion. A single click will stop the spin
+* **Zoom** - using the mouse wheel, the figure can be zoomed in and out
+* **Pan** - holding Shift while pressing a mouse button and dragging will move the camera around the 3D space
+* **Rotate** - clicking and holding a mouse button will allow you to rotate the view about the current center of focus. The rotation will continue if the mouse button is released while the mouse it still in motion. A single click will stop the spin
 
 The figure is enclosed within a draw rectangle, which can be broken out of, with orbits and bodies being clipped from sight due to panning and zooming. If you can't bring them back into view, clicking the icon in the upper-right corner of the figure will reset it back to its initial load state.
 
