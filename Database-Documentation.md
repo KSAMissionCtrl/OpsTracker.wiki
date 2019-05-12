@@ -269,8 +269,8 @@ First record should contain the launch UT and initial values for all fields. DO 
 `Video` - True if there is a video feed for this entry, false otherwise  
 `[Camera]` - The name of the camera capturing the footage  
 `[CommLost]`* - used to show a break in telemetry data  
-`Event` - string describing the current status (meco, booster sep, etc). If omitted, no change to text  
-`Image` - URL of img to depict current status. If omitted, no change to image  
+`[Event]` - string describing the current status (meco, booster sep, etc). If omitted, no change to text  
+`[Image]` - URL of img to depict current status. If omitted, no change to image  
 `[Tweet]` - if present, this text will be tweeted during a *live* launch. Telemetry playbacks will not send tweets  
 `[Phase]` - if present, changes the color of the ascent path to represent a new phase of the ascent and labels the line with this text  
 `[EventMark]` - if present, drops a marker on the ascent path to signify a notable event happening at that point
