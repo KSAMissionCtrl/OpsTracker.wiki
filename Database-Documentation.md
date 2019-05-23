@@ -187,6 +187,8 @@ These recordsets contain information that allows for the display of items on a d
 `[POI]` - string of data that contains all points of interest to be displayed  
 `[Anomalies]` - string of data that contains all anomalies to be displayed  
 `[Labels]` - string of data that contains all labels to be displayed  
+`[Airports]` - string of data that contains all airports to be displayed  
+`[GroundStations]` - string of data that contains all ground stations to be displayed  
 `[Aerial]` - if checked, the dynamic map will allow the user to see satellite imagery of the body  
 `[Satellite]` - if checked, the dynamic map will allow the user to see satellite imagery of the body (this only offers another name for the same type of imagery. If both are checked the map layer will be named Satellite)  
 `[Relief]` - if checked, the dynamic map will allow the user to see terrain data of the body, and the elevation data will show in the Info control  
@@ -225,6 +227,20 @@ These recordsets contain information that allows for the display of items on a d
 `Lat` - latitude of the label position  
 `Lng` - longitude (same as above) - if greater than 180 it should be subtracted by 360 before entered into this field  
 `Title` - what is displayed for the label. If a hyperlink is used, be sure to wrap in single quotes  
+
+**Airports String:** `Lat;Lon;Title[|next item]`
+
+`Lat` - latitude of the airport position  
+`Lng` - longitude (same as above) - if greater than 180 it should be subtracted by 360 before entered into this field  
+`Title` - what is displayed for the airport name. If a hyperlink is used, be sure to wrap in single quotes  
+
+**Ground Station String:** `Lat;Lon;Alt;Title;MaxRange[|next item]`
+
+`Lat` - latitude of the ground station position  
+`Lng` - longitude (same as above) - if greater than 180 it should be subtracted by 360 before entered into this field  
+`Alt` - altitude, in meters  
+`Title` - the name given to the Ground Station. If a hyperlink is used, be sure to wrap in single quotes  
+`[MaxRange]` - the range, in meters, this station can communicate in. If left empty, the range is infinite which means it can talk to any probe within the current planetary system that is visible over the horizon
 
 # db[Craft ID]
 
