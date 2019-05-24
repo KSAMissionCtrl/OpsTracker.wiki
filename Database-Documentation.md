@@ -240,7 +240,7 @@ These recordsets contain information that allows for the display of items on a d
 `Lng` - longitude (same as above) - if greater than 180 it should be subtracted by 360 before entered into this field  
 `Alt` - altitude, in meters  
 `Title` - the name given to the Ground Station. If a hyperlink is used, be sure to wrap in single quotes  
-`[MaxRange]` - the range, in meters, this station can communicate in. If left empty, the range is infinite which means it can talk to any probe within the current planetary system that is visible over the horizon
+`MaxRange` - the range, in meters, this station can communicate in. If set to 0, the range is infinite which means it can talk to any probe within the current planetary system that is visible over the horizon
 
 # db[Craft ID]
 
