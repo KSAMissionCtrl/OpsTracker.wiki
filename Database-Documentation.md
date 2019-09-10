@@ -207,11 +207,11 @@ These recordsets contain information that allows for the display of items on a d
 `Lng` - longitude (same as above) - if greater than 180 it should be subtracted by 360 before entered into this field  
 `Alt` - altitude, in meters (can also be taken from the flag's VESSEL{} in the SFS file)  
 `Title` - the name given to the flag (can also be taken from the flag's VESSEL{} in the SFS file)  
-`Crew` - who was involved in the mission that planted the flag (or just the kerbal who planted it - can be taken from the flag's VESSEL{} in the SFS file)  
+`Crew` - who was involved in the mission that planted the flag (or just the kerbal who planted it - can be taken from the flag's VESSEL{} in the SFS file). If `null` then this field is omitted from the popup text  
 `Plaque` - the inscription on the flag (can also be taken from the flag's VESSEL{} in the SFS file)  
 `Placed` - the UT the flag was placed on  
-`Link` - full URL to whatever expanded material involving the flag's placement (like a mission report)  
-`LinkText` - the text that will be hyperlinked  
+`Link` - full URL to whatever expanded material involving the flag's placement (like a mission report) or the database name of a vessel  
+`LinkText` - the text that will be hyperlinked. If `null` then it is assumed the database name of a vessel is used to select it in the Ops Tracker when the link is clicked  
 
 **POI String:** `Lat;Lon;Alt;Title;Desc[|next item]`
 
