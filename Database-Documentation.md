@@ -291,12 +291,18 @@ Assumes a 1s interval between records!
 `[Event]` - string describing the current status (meco, booster sep, etc). If omitted, no change to text  
 `[Image]` - full URL of image to depict current status. If omitted, no change to image  
 `[Phase]` - if present, changes the color of the ascent path to represent a new phase of the ascent and pops up a label for line with this text  
-`[EventMark]` - if present, drops a marker on the ascent path to signify a notable event happening at that point, with this text as its popup label
+`[EventMark]` - if present, drops a marker on the ascent path to signify a notable event happening at that point, with this text as its popup label   
+`[FieldStatus]` - flashes the background of specific data fields either yellow or red for the one second that the field is used. What to flash is defined by a delimited string
 
 **AoAWarn String:** `Text:Color`
 
 `Text` - what to display  
 `color` - CSS color name for the text (red, green, orange, etc)
+
+**FieldStatus String:** `Field:Code[_next entry]`
+
+`Field` - the name of the JQuery element to flash  
+`Code` - the color to flash. `wrn` for yellow, `err` for red  
 
 ## Craft Comms Fields
 
