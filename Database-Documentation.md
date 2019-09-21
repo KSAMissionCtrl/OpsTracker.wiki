@@ -354,12 +354,12 @@ Each image map should have a unique ID like `craftOverlayMap1`, `craftOverlayMap
 `Ecliptic`- full URL to the image of the ecliptic (side) view for the orbit  
 `Polar` - full URL to the image of the polar (top-down) view for the orbit OR caption to use for the first image if only one orbital diagram needed
 
-**Content String - Orbital, Static Only:** `!Ecliptic|Polar[Top,Left]` <-NOTE brackets are required and do not denote optional items
+**Content String - Orbital, Static Only:** `!Ecliptic|[Polar[Top,Left]]`
 
 `Ecliptic`- URL to the image of the ecliptic (side) view for the orbit  
-`Polar` - URL to the image of the polar (top-down) view for the orbit  
-`Top` - offset in pixels from the top of the content area to show the orbital information box  
-`Left` - offset in pixels from the left of the content area to show the orbital information box
+`Polar` - URL to the image of the polar (top-down) view for the orbit. Can be replaced with any string value that does not include ".png" so it knows that this is not an image. This will instead center the single image defined by `Ecliptic` and use this string as a tooltip caption  
+`[Top` - offset in pixels from the top of the content area to show the orbital information box. **NOTE** the opening bracket is required and does not denote an optional value, although this value can indeed be optional  
+`Left]` - offset in pixels from the left of the content area to show the orbital information box **NOTE** the closing bracket is required and does not denote an optional value, although this value can indeed be optional if `Top` is also not included  
 
 ## Craft Ports Fields
 
