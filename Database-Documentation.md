@@ -91,7 +91,13 @@ This page holds details on all the fields for all the databases used by the Oper
 `Speciality` - what the kerbal is best at  
 `Hobbies` - what the kerbal enjoys in spare time  
 `FamName` - the family name as a youngster before taking on the communal Kerman name  
-`Bio` - the history of the kerbal prior to joining the KSA
+`Bio` - the history of the kerbal prior to joining the KSA  
+`Deactivation` - delimited string with information on why/when the kerbal left the KSA duty roster
+
+**Deactivation String:** `UT;Reason`
+
+`UT` - the time at which the kerbal ceased to be an active duty member   
+`Reason` - Short description for tooltip that will read "[Reason] on [UT Date]" so for example "Deceased on 12/1/12"
 
 ## Distance Fields - dst[craft id]toKerbin
 
