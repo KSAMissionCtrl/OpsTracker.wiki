@@ -258,7 +258,7 @@ These recordsets contain information that allows for the display of items on a d
 
 [[Ascent Data] recordset](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Database-Documentation#ascent-data-fields) contains telemetry information for vessel ascent to orbit after launch.  
 [[Craft Comms] recordset](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Database-Documentation#craft-comms-fields) contains information on any communications equipment aboard.  
-[Craft Data recordset](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Database-Documentation#craft-data-fields) contains various general information about the vessel that is always displayed with every update.  
+[[Craft Data] recordset](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Database-Documentation#craft-data-fields) contains various general information about the vessel that is always displayed with every update.  
 [[Craft Ports] recordset](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Database-Documentation#craft-ports-fields) contains information on the status of any docking ports the craft has  
 [[Craft Resources] recordset](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Database-Documentation#craft-resources-fields) contains information on vessel resources, types and weight.  
 [[Crew Manifest] recordset](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Database-Documentation#crew-manifest-fields) contains information on any astronauts currently aboard.  
