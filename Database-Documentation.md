@@ -477,7 +477,7 @@ NOTE: fields can be text, but there should be NO commas included in any of these
 ## Launch Times Fields
 
 `UT` - the time at which this change occurs  
-`[LaunchTime]` - the UT at which the planned launch is to occur. If left blank, this will denote a delay in the launch schedule
+`LaunchTime` - the UT at which the planned launch is to occur. If it is the exact same time as `UT`, this will indicate the launch is on HOLD status
 
 The final entry in the recordset is the actual launch time.
 
