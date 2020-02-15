@@ -53,7 +53,7 @@ This page holds details on all the fields for all the databases used by the Oper
 `UTEnd` - the time at which the mission came to an end  
 `Text` - context for how the mission ended (Mission Terminated, Vessel Destroyed, Mission Successful, etc)
 
-**Patches String:** `ProgramName;PatchURL;PageURL|VesselName;PatchURL[;PageURL][|MissionName;PatchURL]`
+**Patches String:** `ProgramName;PatchURL;PageURL|VesselName;PatchURL[;PageURL][|PatchURL]`
 
 `ProgramName` - the name of the program. Do not include "Program"  
 `PatchURL` - the full URL to the patch image  
@@ -61,7 +61,6 @@ This page holds details on all the fields for all the databases used by the Oper
 `VesselName` - the name of the vessel  
 `PatchURL` - the full URL to the patch image  
 `[PageURL]` - the full URL to the page holding the vessel data  
-`[MissionName]` - the name of the mission assigned to this vessel  
 `[PatchURL]` - the full URL to the patch image
 
 **Related String:** `DB;Name;Desc`
