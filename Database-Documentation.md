@@ -411,6 +411,7 @@ Each image map should have a unique ID like `craftOverlayMap1`, `craftOverlayMap
 
 `UT` - the time at which this change occurs  
 `[Rendezvous]` - the DB name of the craft that you want to render an orbit for at the same time, will suppress rendering of any `PlannedObt` data in the [Flightplan recordset](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Database-Documentation#flightplan-fields) for the same time period   
+`[SOI Event]` - delimited string that describes an SOI exit/entry that should put a hold on all trajectory calculations until a new Flight Data record is loaded   
 `VelocityPe` - the speed of the craft at lowest point along current trajectory  
 `VelocityAp` - the speed of the craft at highest point along current trajectory  
 `Periapsis` - the altitude, in km, of lowest point along current trajectory  
@@ -423,6 +424,14 @@ Each image map should have a unique ID like `craftOverlayMap1`, `craftOverlayMap
 `RAAN` - right ascension of ascending node of the current trajectory in degrees  
 `Arg` - argument of periapsis of the current trajectory in degrees  
 `TrueAnom` - true anomaly of the current trajectory in degrees  
+
+**SOI Event String:** `UT;Type;Reason;Lat;Lng`
+
+`UT` - the time of the SOI event   
+`Type` - "entry" or "exit" to display the proper map marker   
+`Reason` - verbose explanation of why the orbital data is unavailable   
+`Lat` - latitude of the event   
+`Lng` - longitude of the event
 
 NOTE: fields can be text, but there should be NO commas included in any of these values. Numbers will be formatted via ASP/JS
 
