@@ -63,11 +63,12 @@ This page holds details on all the fields for all the databases used by the Oper
 `[PageURL]` - the full URL to the page holding the vessel data  
 `[PatchURL]` - the full URL to the patch image
 
-**Related String:** `DB;Name;Desc`
+**Related String:** `DB;Name;Desc[;UT]`
 
 `DB` - the database name of the vessel  
 `Name` - the displayed name of the vessel  
-`Desc` - the relationship between the two craft
+`Desc` - the relationship between the two craft  
+`[UT]` - the time the relationship between the two craft should appear
 
 **AddlRes String:** `UT;Desc;Link[|next entry]`
 
