@@ -87,7 +87,7 @@ This page holds details on all the fields for all the databases used by the Oper
 `Kerbal` - the name of the kerbal's database record (see [db[Kerbal]](#dbkerbal))  
 `Timeline` - the full URL of the twitter collection for this kerbal's tweets  
 `FullName` - the actual name of the kerbal  
-`BirthDate` - YYYY-MM-DD of the day the kerbal was born  
+`BirthDate` - MM/DD/YYYY of when the kerbal was born  
 `Speciality` - what the kerbal is best at  
 `Hobbies` - what the kerbal enjoys in spare time  
 `FamName` - the family name as a youngster before taking on the communal Kerman name  
