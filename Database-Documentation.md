@@ -97,7 +97,7 @@ This page holds details on all the fields for all the databases used by the Oper
 **Deactivation String:** `UT;Reason`
 
 `UT` - the time at which the kerbal ceased to be an active duty member   
-`Reason` - Short description for tooltip that will read "[Reason] on [UT Date]" so for example "Deceased on 12/1/12". *NOTE* - "Deceased" is the official term used by the Ops Tracker to denote a dead kerbal, and should be supplied for the Reason in the event of death
+`Reason` - Short description for tooltip that will read "[Reason] on [UT Date]" so for example "Deceased on 12/1/12". **NOTE** - "Deceased" is the official term used by the Ops Tracker to denote a dead kerbal, and should be supplied for the Reason in the event of death
 
 ## Distance Fields - dst[craft id]toKerbin
 
