@@ -316,10 +316,11 @@ Assumes a 1s interval between records!
 `Connection` - Whether this craft has a connection to KSC at this time. If so, signal delay will be calculated  
 `Comms` - string containing information of all the communications arrays aboard the craft at this time
 
-**Comms String:** `Type;Desc[|next entry]`
+**Comms String:** `Type;Desc[;Active][|next entry]`
 
 `Type` - either "omni" or "dish" to show the appropriate icon  
-`Desc` - what will show up in the tooltip for the icon image
+`Desc` - what will show up in the tooltip for the icon image  
+`[Active]` - true or false value to determine if this comm is being used at the time
 
 ## Craft Data Fields
 
