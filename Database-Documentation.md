@@ -332,7 +332,7 @@ Assumes a 1s interval between records!
 `CraftDescContent` - HTML code to fill in the dialog box that appears when user clicks the craft description title  
 `[NextEventTitle]` - text that appears with the Scheduled Event list option if a future event is scheduled. Only shown if this record is the current event  
 `[Content]` - either a delimited string that displays a dynamic map or pre-laid out static imagery, or HTML that displays whatever it is programmed to display  
-`[DistanceTraveled]` - the total (not change in) distance (in km) the spacecraft has traveled since launch  
+`[DistanceTraveled]` - the total (not change in) distance (in km) the spacecraft has traveled since launch. Number should be pre-formatted  
 
 **CraftImg String:** `ImgNormal~ImgBurn~ImgThrust~ImgMap[|next item]`
 
