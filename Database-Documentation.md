@@ -25,7 +25,7 @@ This page holds details on all the fields for all the databases used by the Oper
 `ID` - a unique number, used only for the database key, not by the Ops Tracker. Can be anything as long as it's unique  
 `DB` - the name of the database containing the craft information, minus the "db" or "dbFlt" prefix. This is the same name that must be appended to the [db[Craft]](#dbcraft) or [dbFlt[Flight]](#dbfltflight) file for this vessel  
 `Vessel` - the printed name of the vessel to appear in the menu, can contain a single name or delimited string of multiple names  
-`Type` - the name of a vessel description that corresponds to a PNG image file on the server, should match all in-game types (ship, probe, debris, etc)  
+`Type` - the name of a vessel description that corresponds to a PNG image file on the server, should match all in-game types (ship, probe, debris, etc), can contain a single type or delimited string of multiple types  
 `Desc` - a description of the vessel that will appear as pop-up text when the link is hovered over in the event calendar. Text is constrained to within the menu area so description can be verbose, but shorter is better   
 `SOI` - a delimited string that tells the Flight Tracker what SOI the craft is in at what time   
 `[MissionStartTime]` - the UT when the mission officially began, be that when an object was discovered, released from another vessel, or launched. If left blank the Vessel Details view will attempt to derive the launch time from the Launches recordset while the menu will sort the start time from the last SOI field entry   
@@ -41,6 +41,11 @@ This page holds details on all the fields for all the databases used by the Oper
 
 `[UT]` - the time at which the vessel is to begin being referenced by this name in the menu (name changes for title of page comes from actual vessel DB)   
 `Name` - The name of the vessel to show up in the vessel menu. Can just be a single name, no delimination, if it never changes  
+
+**Type String:** `[UT;]Type[|next entry]`
+
+`[UT]` - the time at which the vessel is to begin being referenced by this type in the menu and as an icon on the map
+`Type` - The type of the vessel to show up in the vessel menu and on the map. Can just be a single type, no delimination, if it never changes  
 
 **SOI String:** `UT;Ref[|next entry]`
 
