@@ -44,7 +44,7 @@ This page holds details on all the fields for all the databases used by the Oper
 
 **Type String:** `[UT;]Type[|next entry]`
 
-`[UT]` - the time at which the vessel is to begin being referenced by this type in the menu and as an icon on the map
+`[UT]` - the time at which the vessel is to begin being referenced by this type in the menu and as an icon on the map  
 `Type` - The type of the vessel to show up in the vessel menu and on the map. Can just be a single type, no delimination, if it never changes  
 
 **SOI String:** `UT;Ref[|next entry]`
