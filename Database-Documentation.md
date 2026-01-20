@@ -520,10 +520,10 @@ All recordsets can be updated independently.
 `TMD` - Total Mission Days as reported by Final Frontier  
 `TEVA` - Total EVA time, as reported by Final Frontier  
 `Status` - Plain text label for use in sorting crew in menu  
-`[Assignment]` - Plain text label for use in sorting crew in menu  
-`[MissionStart]` - the time in UT that the mission begins to show a countdown or MET
-`[StatusHTML]` - tooltip text that can appear for Status elaboration, can include HTML  
-`[MissionHTML]` - tooltip text that can appear for Mission elaboration, can include HTML  
+`Assignment` - Plain text label for use in sorting crew in menu  
+`[MissionStart]` - the time in UT that the mission begins to show a countdown or MET  
+`StatusHTML` - tooltip text to appear for Status elaboration, can include HTML  
+`MissionHTML` - tooltip text to appear for Mission elaboration, can include HTML  
 `[Vessel]` - the db identifier for the vessel that this kerbal will be performing a mission on
 
 ## Missions Fields
