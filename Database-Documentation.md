@@ -32,8 +32,8 @@ This page holds details on all the fields for all the databases used by the Oper
 `[MissionEnd]` - a delimited string that contains details on the termination of the mission. If it is not included, the menu will sort end mission times by the last SOI field entry   
 `[Patches]` - a delimited string containing information for 2-3 different patch types that can be displayed to the left of the vessel name in the Vessel Details view  
 `[Related]` - a delimited string containing information for a craft that is related to this vessel, like a rover or lander or delivery vehicle  
-`[ImgTags]` - a delimited string of tag identifiers that would reference this vessel in flickr tag searches  
-`[SiteTags]` - a delimited string of tag identifiers that would reference this vessel in KSA website searches  
+`[ImgTags]` - a "+OR+" delimited string of tag identifiers that would reference this vessel in flickr tag searches  
+`[SiteTags]` - a comma delimited string of tag identifiers that would reference this vessel in KSA website searches  
 `[AddlRes]` - a delimited string containing external link information for the vessel  
 `[Timeline]` - a delimited string with information on a twitter timeline that contains tweets specifically for this vessel
 
