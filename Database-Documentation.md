@@ -199,18 +199,18 @@ These recordsets contain information that allows for the display of items on a d
 
 ## Fields
 
-`UT` - the time at which the data in this recordset should be displayed  
+`RefID` - the number corresponding to the body's `ID` in `ops.bodyCatalog`   
 `[Flags]` - a delimited string that contains all flags to be displayed  
 `[POI]` - a delimited string that contains all points of interest to be displayed  
 `[Anomalies]` - a delimited string that contains all anomalies to be displayed  
 `[Labels]` - a delimited string that contains all labels to be displayed  
 `[Airports]` - a delimited string that contains all airports to be displayed  
 `[GroundStations]` - a delimited string that contains all ground stations to be displayed  
-`[Aerial]` - if checked, the dynamic map will allow the user to see satellite imagery of the body  
-`[Satellite]` - if checked, the dynamic map will allow the user to see satellite imagery of the body (this only offers another name for the same type of imagery. If both are checked the map layer will be named Satellite)  
-`[Relief]` - if checked, the dynamic map will allow the user to see terrain data of the body, and the elevation data will show in the Info control  
-`[Slope]` - if checked, the dynamic map will allow the user to see slope data of the body, and the slope data will show in the Info control  
-`[Biome]` - if checked, the dynamic map will allow the user to see biome data of the body, and the current biome will show in the Info control  
+`[Aerial]` - if not less than zero, the dynamic map will allow the user to see satellite imagery of the body after that UT  
+`[Satellite]` - if not less than zero, the dynamic map will allow the user to see satellite imagery of the body after that UT   
+`[Terrain]` - if not less than zero, the dynamic map will allow the user to see terrain data of the body, and the elevation data will show in the Info control after that UT   
+`[Slope]` - if not less than zero, the dynamic map will allow the user to see slope data of the body, and the slope data will show in the Info control after that UT   
+`[Biome]` - if not less than zero, the dynamic map will allow the user to see biome data of the body, and the current biome will show in the Info control after that UT   
 
 **Flags String:** `Lat;Lon;Alt;Title;Crew;Plaque;Placed;Link;LinkText[|next item]`
 
@@ -224,35 +224,40 @@ These recordsets contain information that allows for the display of items on a d
 `Link` - full URL to whatever expanded material involving the flag's placement (like a mission report) or the database name of a vessel  
 `LinkText` - the text that will be hyperlinked. If `null` then it is assumed the database name of a vessel is used to select it in the Ops Tracker when the link is clicked  
 
-**POI String:** `Lat;Lon;Alt;Title;Desc[|next item]`
+**POI String:** `UT;Lat;Lon;Alt;Title;Desc[|next item]`
 
+`UT` - the time the marker becomes active on the map   
 `Lat` - latitude of the POI position  
 `Lng` - longitude (same as above) - if greater than 180 it should be subtracted by 360 before entered into this field  
 `Alt` - altitude, in meters  
 `Title` - the name given to the POI. If a hyperlink is used, be sure to wrap in single quotes  
 `[Desc]` - a description of the item being labeled, if left out it should be 'null'  
 
-**Anomalies String:** `Lat;Lon;Alt;Title[|next item]`
+**Anomalies String:** `UT;Lat;Lon;Alt;Title[|next item]`
 
+`UT` - the time the marker becomes active on the map   
 `Lat` - latitude of the anomaly position  
 `Lng` - longitude (same as above) - if greater than 180 it should be subtracted by 360 before entered into this field  
 `Alt` - altitude, in meters  
 `[Title]` - the name given to the anomaly, if left out it should be 'null'. If a hyperlink is used, be sure to wrap in single quotes  
 
-**Labels String:** `Lat;Lon;Title[|next item]`
+**Labels String:** `UT;Lat;Lon;Title[|next item]`
 
+`UT` - the time the marker becomes active on the map   
 `Lat` - latitude of the label position  
 `Lng` - longitude (same as above) - if greater than 180 it should be subtracted by 360 before entered into this field  
 `Title` - what is displayed for the label  
 
-**Airports String:** `Lat;Lon;Title[|next item]`
+**Airports String:** `UT;Lat;Lon;Title[|next item]`
 
+`UT` - the time the marker becomes active on the map   
 `Lat` - latitude of the airport position  
 `Lng` - longitude (same as above) - if greater than 180 it should be subtracted by 360 before entered into this field  
 `Title` - what is displayed for the airport name. If a hyperlink is used, be sure to wrap in single quotes  
 
-**Ground Station String:** `Lat;Lon;Alt;Title;MaxRange[|next item]`
+**Ground Station String:** `UT;Lat;Lon;Alt;Title;MaxRange[|next item]`
 
+`UT` - the time the marker becomes active on the map   
 `Lat` - latitude of the ground station position  
 `Lng` - longitude (same as above) - if greater than 180 it should be subtracted by 360 before entered into this field  
 `Alt` - altitude, in meters  
