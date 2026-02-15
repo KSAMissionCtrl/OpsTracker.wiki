@@ -206,11 +206,11 @@ These recordsets contain information that allows for the display of items on a d
 `[Labels]` - a delimited string that contains all labels to be displayed  
 `[Airports]` - a delimited string that contains all airports to be displayed  
 `[GroundStations]` - a delimited string that contains all ground stations to be displayed  
-`[Aerial]` - if not less than zero, the dynamic map will allow the user to see satellite imagery of the body after that UT  
-`[Satellite]` - if not less than zero, the dynamic map will allow the user to see satellite imagery of the body after that UT   
-`[Terrain]` - if not less than zero, the dynamic map will allow the user to see terrain data of the body, and the elevation data will show in the Info control after that UT   
-`[Slope]` - if not less than zero, the dynamic map will allow the user to see slope data of the body, and the slope data will show in the Info control after that UT   
-`[Biome]` - if not less than zero, the dynamic map will allow the user to see biome data of the body, and the current biome will show in the Info control after that UT   
+`Aerial` - if not less than zero, the dynamic map will allow the user to see satellite imagery of the body after that UT  
+`Satellite` - if not less than zero, the dynamic map will allow the user to see satellite imagery of the body after that UT   
+`Terrain` - if not less than zero, the dynamic map will allow the user to see terrain data of the body, and the elevation data will show in the Info control after that UT   
+`Slope` - if not less than zero, the dynamic map will allow the user to see slope data of the body, and the slope data will show in the Info control after that UT   
+`Biome` - if not less than zero, the dynamic map will allow the user to see biome data of the body, and the current biome will show in the Info control after that UT   
 
 **Flags String:** `Lat;Lon;Alt;Title;Crew;Plaque;Placed;Link;LinkText[|next item]`
 
