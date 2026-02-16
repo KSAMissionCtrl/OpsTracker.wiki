@@ -232,7 +232,7 @@ These recordsets contain information that allows for the display of items on a d
 `Lat` - latitude of the POI position  
 `Lng` - longitude (same as above) - if greater than 180 it should be subtracted by 360 before entered into this field  
 `Alt` - altitude, in meters  
-`Title` - the name given to the POI. If a hyperlink is used, be sure to wrap in single quotes. Can have multiple UT-based titles in the format `UT=title:[next title]`  
+`Title` - the name given to the POI. If a hyperlink is used, be sure to wrap in single quotes. Can have multiple UT-based titles in the format `UT=title:[next title]` **NOTE** - title changes must be placed in time order from earliest to latest    
 `[Desc]` - a description of the item being labeled, if left out it should be 'null'  
 
 **Anomalies String:** `UT;Lat;Lon;Alt;Title[|next item]`
@@ -241,21 +241,21 @@ These recordsets contain information that allows for the display of items on a d
 `Lat` - latitude of the anomaly position  
 `Lng` - longitude (same as above) - if greater than 180 it should be subtracted by 360 before entered into this field  
 `Alt` - altitude, in meters  
-`[Title]` - the name given to the anomaly, if left out it should be 'null'. If a hyperlink is used, be sure to wrap in single quotes. Can have multiple UT-based titles in the format `UT=title:[next title]`  
+`[Title]` - the name given to the anomaly, if left out it should be 'null'. If a hyperlink is used, be sure to wrap in single quotes. Can have multiple UT-based titles in the format `UT=title:[next title]` **NOTE** - title changes must be placed in time order from earliest to latest    
 
 **Labels String:** `UT;Lat;Lon;Title[|next item]`
 
 `UT` - the time the marker becomes active on the map   
 `Lat` - latitude of the label position  
 `Lng` - longitude (same as above) - if greater than 180 it should be subtracted by 360 before entered into this field  
-`Title` - what is displayed for the label. Can have multiple UT-based titles in the format `UT=title:[next title]`  
+`Title` - what is displayed for the label. Can have multiple UT-based titles in the format `UT=title:[next title]` **NOTE** - title changes must be placed in time order from earliest to latest    
 
 **Airports String:** `UT;Lat;Lon;Title[|next item]`
 
 `UT` - the time the marker becomes active on the map   
 `Lat` - latitude of the airport position  
 `Lng` - longitude (same as above) - if greater than 180 it should be subtracted by 360 before entered into this field  
-`Title` - what is displayed for the airport name. If a hyperlink is used, be sure to wrap in single quotes. Can have multiple UT-based titles in the format `UT=title:[next title]`  
+`Title` - what is displayed for the airport name. If a hyperlink is used, be sure to wrap in single quotes. Can have multiple UT-based titles in the format `UT=title:[next title]` **NOTE** - title changes must be placed in time order from earliest to latest    
 
 **Ground Station String:** `UT;Lat;Lon;Alt;Title;MaxRange[|next item]`
 
@@ -263,7 +263,7 @@ These recordsets contain information that allows for the display of items on a d
 `Lat` - latitude of the ground station position  
 `Lng` - longitude (same as above) - if greater than 180 it should be subtracted by 360 before entered into this field  
 `Alt` - altitude, in meters  
-`Title` - the name given to the Ground Station. If a hyperlink is used, be sure to wrap in single quotes. Can have multiple UT-based titles in the format `UT=title:[next title]`  
+`Title` - the name given to the Ground Station. If a hyperlink is used, be sure to wrap in single quotes. Can have multiple UT-based titles in the format `UT=title:[next title]` **NOTE** - title changes must be placed in time order from earliest to latest    
 `[MaxRange]` - the range, in meters, this station can communicate in. If set to 'null', the range is infinite which means it can talk to any probe within the current planetary system that is visible over the horizon
 
 # db[Craft]
