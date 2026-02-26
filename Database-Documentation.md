@@ -35,7 +35,7 @@ This page holds details on all the fields for all the databases used by the Oper
 `[ImgTags]` - a "+OR+" delimited string of tag identifiers that would reference this vessel in flickr tag searches  
 `[SiteTags]` - a comma delimited string of tag identifiers that would reference this vessel in KSA website searches  
 `[AddlRes]` - a delimited string containing external link information for the vessel  
-`[Timeline]` - a delimited string with information on a twitter timeline that contains tweets specifically for this vessel
+`[Timeline]` - a number referencing the page or post ID on the KSA website which holds the timeline for this vessel
 
 **Vessel String:** `[UT;]Name[|next entry]`
 
@@ -80,11 +80,6 @@ This page holds details on all the fields for all the databases used by the Oper
 `UT` - the time this resource should be available to the user  
 `Desc` - description of the resource that will appear over the icon in a popup. This must also match a predefined label in the `AddlResourceItems` array in ksaGlobals.js so the proper icon is displayed  
 `Link` - full URL to the resource
-
-**Timeline String:** `[UT;]Link`
-
-`[UT]` - the time at which this timeline is visible to the user. Not including it means it is shown immediately  
-`Link` - full URL for the twitter collection
 
 ## Crew Fields
 
