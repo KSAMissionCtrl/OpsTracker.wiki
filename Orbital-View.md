@@ -16,20 +16,21 @@ The figure is enclosed within a draw rectangle, which can be broken out of, with
 
 Only left-clicking will select objects. Not all objects in the figure can be selected but the following can:
 
-* **Bodies** - any planet or moon can be selected for more information (see [Body Information Dialog](#body-information-dialog)) by clicking on the sphere that represents the body (_not_ the SOI). In the case of small bodies that cannot be seen easily, clicking on the orbital line itself will reveal the location of the body, which can then be clicked on.
-* **Vessels/Asteroids** - in the case of vessels/asteroids, you can always click on their orbit line to select them, or on their position if you can see it. Once a vessel or asteroid's orbit is selected, clicking on its position will bring you to its [Vessel Details](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Vessel-Details) page.
+* **Bodies** - any planet or moon can be selected to open the information dialog by clicking on the position sphere that represents the body (_not_ the SOI). This only happens as long as its orbit is shown, which means if orbits are hidden it needs to be clicked twice
+* **Vessels/Asteroids** - in the case of vessels/asteroids, clicking on its position sphere will bring you to its Vessel page as long as its orbit is shown, which means if orbits are hidden it needs to be clicked twice
+* **Orbits** - selecting an orbit is only possible when visible, and will have a varied interaction depending on the state of the display options and whether the object is currently selected or not. If it is not, clicking on the orbit will select it
 
-Any names that are visible can be clicked on as well, which acts the same as selecting their position sphere.
+Clicking on an empty area of the figure will unselect any object
 
 # Display Options
 
 You can control the information that is shown on the figure using the check boxes at the bottom, which have the following behaviors:
 
-* **Show Nodes** - When selected, this option will display every Apoapse/Periapse (blue) and Ascending Node/Descending Node (green) node in the entire figure. When unselected, any nodes not set to display via a body's individual options will be hidden. Any orbit currently selected will also not have its nodes hidden. Nodes will not be displayed if orbits themselves are hidden
-* **Show Names** - When selected, this option will display the name of every body, vessel and asteroid in the figure. When unselected, all names will be hidden except for any currently-selected orbit
-* **Show Orbits** - When selected, this option will display the trajectories of all bodies, vessels and asteroids in the figure. When unselected, trajectories will be hidden, including any that are currently selected and any nodes that are currently visible.
+* **Show Names** - When selected, this option will display the name of every body, vessel and asteroid in the figure. When unselected, all names will be hidden except for any currently-selected object.
+* **Show Nodes** - When selected, this option will display every Apoapse/Periapse (blue) and Ascending/Descending Node (green) node in the entire figure. When unselected, any visible orbit will have its nodes hidden, and clicking on a visible orbit of a selected object will toggle them on and off. Nodes will never be displayed for any orbits that are hidden, so if Show Orbits is unchecked and and object is not selected its orbit will be hidden
+* **Show Orbits** - When selected, this option will display the trajectories of all bodies, vessels and asteroids in the figure. When unselected, trajectories will be hidden, including any that are currently selected. When orbits are hidden, selecting a position sphere will make them visible again. Clicking on the orbit will hide it unless Show Nodes is also unchecked, in which case it will show the nodes. Clicking again will hide the nodes and the orbit.
 
-When orbits are hidden, selecting an object will make them visible again. For planets/moons clicking on their location will hide the orbit. For vessels/asteroids clicking on their orbit will hide the node information that pops up, clicking on their orbit again will hide the orbit. This gives you the option to selectively display as many orbits as you want.
+These options give you the ability to selectively display as many orbits and as much information as you want.
 * **Show Reference Line** - This line points along the plane of the system and you can click on it to re-orient your view to a top-down perspective
 
 # Vessel/Asteroid Filters
