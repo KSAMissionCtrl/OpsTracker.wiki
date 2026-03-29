@@ -1,16 +1,19 @@
-When you click on a body (planet or moon) in the [Operations Menu](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Navigation#the-operations-menu) under the Active Vessels section it will load a 3D [Geogebra](https://www.geogebra.org/) figure of the system that body resides in. Only bodies that have active vessels or asteroids in orbit around them will be listed in the menu, but the option to choose the Kerbol System in general is always available from which you can navigate to any body. Any dotted orbital lines represent the trajectory being inside or behind an SOI bubble or atmosphere. It is dependent on your viewpoint and does not always mean the orbit is passing *through* the SOI or atmosphere. Although it may be hard to see at the scales normally depicted, the figure _is_ being updated every second with the motion of all bodies/vessels/asteroids shown.
+When you click on a body (planet or moon) in the [Operations Menu](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Navigation#the-operations-menu) under the Active Vessels section, or use a link in the **Body Information Dialog** to View System/Body Orbits it will load a 3D figure of the body and anything that orbits it. Although not all bodies are always shown in the menu, the option to choose the Kerbol System in general is always available from which you can navigate to any body by selecting them. Although it may be hard to see at the scales normally depicted, the figure _is_ being updated every second with the motion of all bodies/vessels/asteroids shown.
 
-![](https://i.imgur.com/Sbi6tVs.png)
+![3JS figure](https://github.com/user-attachments/assets/099db52d-c2ed-4bd9-b8ef-f8c4e00742d8)
+
+The figure will remain locked from interaction for the first few seconds of loading to show off all display options before de-cluttering and becoming interactive.
 
 # Manipulating the 3D Figure
 
-First, in order to affect the 3D figure it must be the active control, which means in some cases (like after changing a check box selection) you will have to click anywhere on it to give it focus. After that, you can do any of the following actions:
+Keyboard and mouse controls are available to manipulate the view:
 
-* **Zoom** - using the mouse wheel, the figure can be zoomed in and out
-* **Pan** - holding Shift while pressing a mouse button and dragging will move the camera around the 3D space
-* **Rotate** - clicking and holding a mouse button will allow you to rotate the view about the current center of focus. The rotation will continue if the mouse button is released while the mouse it still in motion. A single click will stop the spin
+* **Zoom** - using the mouse wheel or Ctrl+Up/Down Arrows, the figure can be zoomed in and out
+* **Pan** - holding the right mouse button and dragging will move the camera around the 3D space. Using Ctrl+Left/Right Arrows will slide the camera side to side
+* **Rotate** - holding the left mouse button and dragging or using the Left/Right Arrow keys will allow you to rotate the view about the current center of focus. The rotation will continue if the mouse button is released while the mouse it still in motion. An exception to this is in the [Asteroid Tracking Network](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Asteroid-Tracking-Network), which can have poor performance so the view stops moving as soon as the button is released
+* **Tilt** - holding the left mouse button and dragging or using the Up/Down Arrow keys will allow you to tilt the view about the current center of focus. Camera movement will behave the same as rotation
 
-The figure is enclosed within a draw rectangle, which can be broken out of, with orbits and bodies being clipped from sight due to panning and zooming. If you can't bring them back into view, clicking the icon in the upper-right corner of the figure will reset it back to its initial load state.
+If you end up with the camera in a situation that affects your ability to see anything, clicking the icon in the upper-right corner of the figure will reset it back to its initial load state.
 
 # Selecting Objects
 
