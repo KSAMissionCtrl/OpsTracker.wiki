@@ -11,3 +11,9 @@ The real-time views of the Operations Tracker work similar to how Kerbal Space P
 In addition to letting you know where a vessel or body is or what a crew member is currently doing, the Operations Tracker also provides additional information to help keep track of missions and generally help you to stay on top of what's going on in the Kerbol System (and beyond?)
 
 For more on how KSA operations work, see our [About page](http://www.kerbalspace.agency/?page_id=697).
+
+# Permalinks
+
+To the right of the footer is a blue link icon you can click to save a permalink to share with others. It is important to use this when sharing links to the website rather than copying what is in the URL address bar as future updates to the site could break these links. Left-clicking will save the URL as-is while right-clicking will ensure that a `ut` parameter is added to the URL with the current time shown on the [Clock](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Clock-&-Event-Calendar).
+
+![permalink icon](https://github.com/user-attachments/assets/d8f0002f-3463-4734-a342-2350cf157e02)
