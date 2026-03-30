@@ -25,3 +25,7 @@ In addition to the account name and timestamp already covered, all links in the 
 The lower-right corner features an icon that can be clicked to show the update in a larger format via a lightbox, which can be useful for seeing text in images.
 
 The images themselves though can also be opened in a lightbox - a gallery if more than one image is present - and captions can accompany some images as well, which will be displayed.
+
+# View Full Collection
+
+The social feed will only display up to 25 of the most-recent updates to alleviate loading performance. If you'd like to browse through earlier updates you can use the link at the bottom of the feed, which will take you to the KSA website and load the feed to the point at which this one leaves off. Note that some of these collections can be quite large and take several seconds to initially load into the KSA website.
