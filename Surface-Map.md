@@ -32,13 +32,13 @@ Beneath the Base Layers will be optional layers that can include markers and pat
 
 * **Sun/Terminator** - This layer will show the current position of the sun and the night/day areas of the body. It is updated once every second.
 * **Labels** - The names of craters, rivers, lakes, cities, locations, etc will be marked with labels. Hovering over the label marker will show the name of the feature, clicking on it will center and zoom the map in closer on that location
-* **Flags** - Any flags that have been planted on the surface of the body will show up at their locations, and you can click on each of them to learn more about the flag and possibly jump to a mission report or image that provides additional context and information
+* **Flags** - While not always actual flags planted on the surface, these markers do note mission-specific locations, and you can click on each of them to learn details
 * **Points of Interest** - Locations on the surface that one might find interesting are marked with these pins. Clicking on them will reveal what makes this location worth mentioning
 * **Anomalies** - Strange signatures picked up by orbiting probes or surface exploration are marked with these pins. Clicking on them will reveal whatever additional information, if any, has been collected about this signature
-* **Ground Stations** - Locations of any dish or antenna structures on the surface that provide mission communication support. Clicking on them will reveal additional details
+* **Ground Stations** - Locations of any dish or antenna structures on the surface that provide mission communication support. Clicking on them will reveal additional details. They will also have horizon circles that show how far they can see
 * **Airports** - Locations of surface installations that can handle the takeoff/landing of aircraft. Clicking on them will reveal additional details
 * **KerBalloon Launches** - Locations where KerBalloons have been released during missions. Clicking on them will reveal additional details
-* **Custom Pins** - This layer will include any pins added to the map through the URL Commands
+* **Custom Pins** - This layer will include any pins added to the map through the **URL Commands**
 * **Orbital Tracks** - This grouping will contain surface paths for orbital vessels, asteroids and moons if they exist at the time
 * **Flight Tracks** - This grouping will contain surface paths for recorded atmospheric flight missions
 
@@ -76,7 +76,7 @@ When hovering your cursor over a surface path, a popup will travel along with it
 
 ## Flight Tracks
 
-Aircraft in the Inactive Vessels section of the [Operations Menu](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Navigation) can be selected to show their flight history as a surface path on the map of Kerbin. You can add as many aircraft plots to the map as you wish by selecting them from the menu. They will not appear when viewing [Vessel Details](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Vessel-Details) but will be re-loaded when the surface map is displayed again. Track colors are assigned in a fixed order that loops and have no meaning other than to distinguish paths from one another. Due to the number of tracks that can be displayed, a group show/hide checkbox is provided.
+Aircraft in the Inactive Vessels section of the [Operations Menu](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Navigation) can be selected to show their flight history as a surface path on the map of Kerbin. You can add as many aircraft plots to the map as you wish by selecting them from the menu. They will not appear when viewing [Vessel Details](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Vessel-Details) but will be re-loaded when the Surface Map is displayed again. Track colors are assigned in a fixed order that loops and have no meaning other than to distinguish paths from one another. Due to the number of tracks that can be displayed, a group show/hide checkbox is provided.
 
 ![Flight Tracks](https://github.com/user-attachments/assets/7c8fb71a-9a97-41d1-9abb-9e9e2b33039f)
 
@@ -90,30 +90,44 @@ These controls allow you to traverse the mission timeline forwards or backwards.
 
 ![Mission Info](https://github.com/user-attachments/assets/0a9ef5b4-a3e5-42b5-8b4a-6b36cb58a649)
 
-This information appears in a dialog box and allows you to see a photo from the flight, details about the mission itself and a link to the mission report. To prevent you from selecting another path, the dialog will not allow other interactions on the page until it is closed.
+This information appears in a dialog box and allows you to see a photo from the flight, details about the mission itself and a link to the mission report. Links within the mission description can be clicked to show pins on the map marking mission-relevant locations. To prevent you from selecting another path, the dialog will not allow other interactions on the map until it is closed.
 
 ### Remove Track
 
-You can also remove the path from the map, although this can also be done using the Layer Control. The only difference is removing the path will make it no longer selectable in the Layer Control and you will have to select it in the Operations Menu to bring it back into view. Removed paths will also not be re-added to the map when returning from a Vessel Details page.
+While you can show/hide the track using the **Layer Control**, removing it also removes it from the control. You will have to select it in the [Operations Menu](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Navigation) to bring it back into view. Removed paths will also not be re-added to the map when returning from a [Vessel Details](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Vessel-Details) page.
 
-### Flight Data
+### Show Altitude
 
-Showing the flight data will redraw the path as a heat line with various colors representing various values. This is currently only set to show variations in elevation above sea level, but future plans will include the option to switch to velocity as well as display a key with value ranges so you can interpret the colors.
+Showing the altitude will redraw the path as a heat line with various colors representing various heights above sea level. A key will appear in the lower-right map corner as the values of the colors changes depending on the highest point in the mission. The option will change to Hide Altitude to allow you to return the path to its former solid color.
 
+### Download CSV
 
+You can download all the flight data as a comma separated values file by clicking on this option.
 
-**NOTE:** because you can't (yet) zoom in very close the flight data is loaded in 15s intervals for faster loading of very long flights
+### Animate Flight
+
+This will frame the entire flight within the view and snake the path along the direction of the flight from start to finish so you can see how it was flown.
 
 # Ground Stations
 
+![Ground Stations](https://github.com/user-attachments/assets/387b83f3-c786-4622-9030-c196050464c4)
+
+When the Ground Stations layer is active, position markers will have a horizon circle rendered around them. This depicts how much of the surface they can see from their current position in orbit. The circles around the ground stations depict how far out to the horizon they can see. Whichever marker has the bigger circle, the other marker must be within it for both markers to be visible to one another.
+
+It's important to note that while an object may be able to _see_ a ground station, this does not mean it has an antenna with the range to communicate with it, or that it is even actively communicating with it even if it can. For this you will want to check the [Deep Space Network](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Deep-Space-Network) or the [Vessel Details](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Vessel-Details) page for the object.
+
 # KerBalloon Launches
+
+![KerBalloon Launches](https://github.com/user-attachments/assets/317f7602-5712-44da-abcd-60142e6b4781)
+
+This layer lets you not only see the position of every successful release of a KerBalloon on the body's surface, additional controls will appear in the top left corner to filter them. Each drop-down is self-explanatory and you can track which filters are active by noting a check mark next to the item.
 
 # URL Commands
 
-You can add several commands to the end of the URL to perform actions to the surface map upon page load. Variables enclosed in <> are required whereas variables in [] are optional. These commands will only have an effect for bodies with a surface map available. All commands can be used together unless otherwise specified.
+You can add several commands to the end of the URL to perform actions to the surface map upon page load. Variables enclosed in [] are optional. These commands will only have an effect for bodies with a surface map available. All commands can be used together unless otherwise specified.
 
-* `&loc=<lat>,<lng>,[popup text]` - Adds a pin to the map at the given coordinates, with an optional popup. If only one pin is added, it will be focused on and the popup made visible after page load. If multiple pins are added, the map will zoom in as much as possible while still being able to see all the pins. Example showing three pins: `http://www.kerbalspace.agency/Tracker/tracker.asp?body=Kerbin-System&loc=12.3658,-2.241587,1st pin&loc=-6.354,25,2nd pin goes <b>BOOM</b>&loc=55,105`
-* `&center=<lat>,<lng>` - Will zoom in and center the view at this point upon loading the map. Example: `http://www.kerbalspace.agency/Tracker/tracker.asp?body=Kerbin-System&center=0,-74`
-* `&layer=<layerNames>` - Display the given layer(s) upon map load, using their names or in some cases shorthand. Example 1: `http://www.kerbalspace.agency/Tracker/tracker.asp?body=Kerbin-System&layer=poi,label`. The comma separator, or any separator, is also not required. Example 2: `http://www.kerbalspace.agency/Tracker/tracker.asp?body=Kerbin-System&points of interest flaglabel` will show three layers. Layer names will always include the least possible term, so `flag` or `flags`, `anomaly` or `anomalies` will all work. Custom pins layer will always show on load, so that is not included. This command works with _any_ layer name you see appearing in the Layer control, not just the examples shown in the image above
-* `&flt` - the name of a flight database to load to display a surface track. Can be chained, currently only recognizes the actual database name
-* `&map` - all the previous commands will display the surface map upon page load but if you want to show the map without doing anything else to it, use this command without any variables. Example: `http://www.kerbalspace.agency/Tracker/tracker.asp?body=Kerbin-System&map`. This command is not meant to be used with any other commands as that would just be repetitive.
+* `&loc=lat,lng,[popup text]` - Adds a pin to the map at the given coordinates, with an optional popup. If only one pin is added, it will be focused on and the popup made visible after page load. If multiple pins are added, the map will zoom in as much as possible while still being able to see all the pins. Example showing three pins: [http://ops.kerbalspace.agency/?body=Kerbin-System&loc=12.3658,-2.241587,1st pin&loc=-6.354,25,2nd pin goes **BOOM**&loc=55,105](http%3A%2F%2Fops.kerbalspace.agency%2F%3Fbody%3DKerbin-System%26loc%3D12.3658%2C-2.241587%2C1st%20pin%26loc%3D-6.354%2C25%2C2nd%20pin%20goes%20%3Cb%3EBOOM%3C%2Fb%3E%26loc%3D55%2C105)
+* `&center=lat,lng` - Will zoom in and center the view at this point upon loading the map. Example: http://ops.kerbalspace.agency/?body=Kerbin-System&center=0,-74
+* `&layer=layerNames` - Display the given layer(s) upon map load, using their names or in some cases shorthand. Example 1: [http://ops.kerbalspace.agency/?body=Kerbin-System&layer=poi,label](http://ops.kerbalspace.agency/?body=Kerbin-System&layer=poi,label). The comma separator, or any separator, is also not required. Example 2: [http://ops.kerbalspace.agency/?body=Kerbin-System&points of interest flaglabel](http://ops.kerbalspace.agency/?body=Kerbin-System&points of interest flaglabel) will show three layers. Layer names will always include the least possible term, so `anomaly` or `anomalies` will work because it's only looking for `anom`. Custom pins layer will always show on load, so that is not included. This command works with _any_ layer name you see appearing in the Layer control, not just the examples shown in the image above
+* `&flt` - the name of a flight database to load to display a surface track. Can be chained
+* `&map` - all the previous commands will display the surface map upon page load but if you want to show the map without doing anything else to it, use this command without any variables. Example: http://ops.kerbalspace.agency/?body=Kerbin-System&map. This command is not meant to be used with any other commands as that would just be repetitive.
