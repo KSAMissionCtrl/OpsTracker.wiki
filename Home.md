@@ -27,3 +27,9 @@ To the right of the footer is a blue link icon you can click to save a permalink
 # Touchscreen Devices
 
 If you are on a mobile touchscreen device the Ops Tracker does its best to accommodate by detecting this and altering inputs accordingly. Most things that require a cursor hover can be interacted with via a tap to display and a tap to hide, while clicking and dragging can be emulated with swipes. Some devices support a two-finger tap for a right click.
+
+# Local Storage & Cache
+
+The Ops Tracker no longer uses cookies and instead saves data to [local storage](https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API). This data is used to track when you last visited and recall your social platform preference. It also keeps tabs on what vessels/crew you have visited so it can tell whether there is updated data it should notify you about. There is absolutely no personal or sensitive information used by the Ops Tracker at all let alone kept in local storage.
+
+The Ops Tracker allows your system to cache any of the data that is downloaded to display information on vessels/crew/ATN catalog/etc but it does attach a date to each fetch call so at most you will be re-downloading files from the server once per day. This is to ensure you have the latest data updates.
