@@ -58,10 +58,6 @@ At the bottom of the **Data Box** you will find two drop-down lists containing e
 
 Missions still in progress can have a Scheduled Event in the Next drop-down list which will bring up a dialog with more information on what is planned for the future.
 
-## Ascent Data Fields
-
-TODO
-
 # The Content Box
 
 This area at the bottom of the page can be used differently depending on the current mission state.
@@ -127,6 +123,22 @@ Stacks will remain for a single central body until they are overwritten by stack
 ### Dynamic Trajectory Info
 
 This orbital view can also be used for showing current orbital data if the body being orbited has no surface map available. In this instance an information box will appear to the upper-right of the right figure to give current position, velocity and altitude data for the vessel over the surface, along with any next upcoming maneuver/apsis.
+
+# Live Launch Ascent
+
+
+
+# Launch Ascent Playback
+
+If the vessel contains a past history
+
+## Ascent Data Info
+
+## Ascent Data Fields
+
+The available data fields for ascent vessel display will always appear in the following order:
+
+## Ascent Data Content
 
 # The Vessel Map vs The Surface Map
 
