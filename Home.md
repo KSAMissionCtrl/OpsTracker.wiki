@@ -23,3 +23,7 @@ For every page in the Ops Tracker you will see a black tag icon to the right of 
 To the right of the footer is a blue link icon you can click to save a permalink to share with others. It is important to use this when sharing links to the website rather than copying what is in the URL address bar as future updates to the site could break these links. Left-clicking will save the URL as-is while right-clicking will ensure that a `ut` parameter is added to the URL with the current time shown on the [Clock](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Clock-&-Event-Calendar).
 
 ![permalink icon](https://github.com/user-attachments/assets/d8f0002f-3463-4734-a342-2350cf157e02)
+
+# Touchscreen Devices
+
+If you are on a mobile touchscreen device the Ops Tracker does its best to accommodate by detecting this and altering inputs accordingly. Most things that require a cursor hover can be interacted with via a tap to display and a tap to hide, while clicking and dragging can be emulated with swipes. Some devices support a two-finger tap for a right click.
