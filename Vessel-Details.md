@@ -1,26 +1,34 @@
-When you select an individual vessel or asteroid from the [Operations Menu](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Navigation#the-operations-menu) or the [Orbital View](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Orbital-View) you will be taken to its details page where you can learn a huge amount of information about the vessel's current state and its history. The details page is broken down into three main sections. The **Info Box** contains a visual look at the vessel (not usually available for asteroids) and detailed information about the background and current state. The **Data Box** contains varying amounts of details about the operational status of the vessel. The **Content Area** can provide additional information depending on the current state of the vessel.
+When you select an individual vessel or asteroid from the [Operations Menu](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Navigation#the-operations-menu) or the [Orbital View](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Orbital-View) you will be taken to its details page where you can learn a huge amount of information about the vessel's current state and history. The details page is broken down into four main sections. The **Header Area** contains patches and title for the vessel. The **Info Box** contains a visual look at the vessel and detailed information about its objective, history and current state. The **Data Box** contains varying amounts of details about the operational status of the vessel. The **Content Area** can provide even more additional information in various formats depending on the current state of the vessel.
 
-![](https://i.imgur.com/e7ZEOme.png)
+![Vessel Details](https://github.com/user-attachments/assets/af8a1d06-1034-4271-8c3d-61a444b35ab7)
 
-Unless otherwise specified, the term "vessel" from hereon out refers both kerbal craft and asteroids.
+Unless otherwise specified, the term "vessel" from hereon out refers both kerbal craft and asteroids that have been assigned names other than their [Asteroid Tracking Network](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Asteroid-Tracking-Network) catalog designation.
 
-# Vessel History
+# A Note on Vessel Data
 
-It's important to first understand that all vessel data pages comprise of various states they are in throughout the course of their mission, which can be accessed by the dropdown lists at the bottom of the Data Box. The data shown for a vessel when it is first loaded is always the most recent state, unless the URL includes a `&ut` command, which will direct the page to pull data from that time period rather than the present time. Any selections made by the Operations Menu will load to the most recent state.
+It's important to keep in mind that all vessel pages comprise of information taken from various states they are in throughout the course of their mission. The data shown for a vessel when it is first loaded is always the most recent state, unless the URL includes a `ut` command, which will direct the page to pull data from that time period instead. There is no "realtime data stream" populating the page when viewing the most recent state, everything is simply extrapolated forward from the time of that last update to the current time. This means that certain things can sometimes be out of date pending a new status snapshot, like right after entering the atmosphere or completing a maneuver.
+
+# Header Area
+
+Here you will see the title of the vessel, which can simply be a name or a lengthy designation to both identify the vehicle (and mission). It will match what is displayed in the Operations Menu.
+
+To the left of the title will be up to three patches you can hover the mouse over to see enlarged in a tooltip. They are (L to R) Program patch, Vessel patch and Mission patch. The patches for Program/Vessel can also link to their associated page/tab on the KSA website for additional information.
 
 # The Info Box
 
-![](https://i.imgur.com/CBq1Sp1.png)
+The image shown in the Info Box is meant to represent the current state of the vessel, which means it will depict changes such as staging or damage. Pay attention to the backgrounds of the vessel images as well, as they can not only depict location but time period if bases or buildings are shown in the background.
 
-The image shown in the Info Box is meant to represent the current state of the vessel, which means it will change to depict changes happening to the vessel, such as staging or damage. Pay attention to the backgrounds of the vessel images as well, as they can not only depict location but time period if bases or buildings are shown in the background.
+In states where part information is available there will also be an icon in the upper-left corner that you can click on to see a larger version of the image for greater detail.
 
-The state of the vessel is given at the bottom of the Info Box, and clicking for Additional Information will open a dialog box with further details of the vessel, its mission and its current status at the time of this state. The dialog can be moved and will update with any state changes when selecting past or future events. It will always open over the vessel image.
+## Additional Information
+
+The state of the vessel is given at the bottom of the Info Box, and clicking for Additional Information will open a dialog box with further details of the vessel, its mission and its current status at the time of this state. The dialog can be moved and will update with any state changes when selecting past or future events. It will always open over the vessel image if closed.
 
 ## Parts Display
 
-![](https://i.imgur.com/bRPcbuP.png)
+![Parts Display](https://github.com/user-attachments/assets/b4107c52-84d3-4829-8910-dd45edbfe516)
 
-In some states the Info Box will display a series of dots over the vessel when the mouse is on the image. Hovering your cursor over them will bring up detailed information about the part under that dot or pointed to by that dot. The dots will not display when the cursor is off the image, but they should appear and fade out after initial data load to at least let you know they are there.
+In some states the image will be overlaid with a pattern of dots when the mouse is on the image. Hovering your cursor over them will bring up detailed information about the part under that dot or pointed to by that dot. The dots will not display when the cursor is off the image, but they will appear and fade out after initial page load to at least let you know they are there.
 
 # The Data Box
 
