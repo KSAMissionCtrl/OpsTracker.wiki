@@ -28,11 +28,15 @@ The state of the vessel is given at the bottom of the Info Box, and clicking for
 
 ![Parts Display](https://github.com/user-attachments/assets/b4107c52-84d3-4829-8910-dd45edbfe516)
 
-In some states the image will be overlaid with a pattern of dots when the mouse is on the image. Hovering your cursor over them will bring up detailed information about the part under that dot or pointed to by that dot. The dots will not display when the cursor is off the image, but they will appear and fade out after initial page load to at least let you know they are there.
+In some states the image will be overlaid with a pattern of dots when the mouse is on the image. Hovering your cursor over them will bring up detailed information about the part under that dot or pointed to by that dot. The dots will not display when the cursor is off the image, but they will appear and fade out after initial page load to at least let you know they are there. If they don't appear and you also don't see an icon in the upper-left corner to enlarge the image, then this state does not have a parts overlay.
 
 # The Data Box
 
-There are a total of 16 data fields that can be used to show additional details about the current state of the vessel and not all are currently being used by the Operations Tracker nor will all appear at all times - only if the vessel has that data to display will the field be shown. All image icons that appear in a data field can be hovered over with the mouse cursor for a tooltip with additional information. Text can also contain additional details in tooltips, identified by a dotted underline. The data fields will always appear in the following order:
+There are a total of 16 available fields in the box that can be used to show additional details about the current state of the vessel and not all are currently being used by the Operations Tracker nor will all appear at all times - only if the vessel has that data to display will the field be shown. All image icons that appear in a data field can be hovered over with the mouse cursor for a tooltip with additional information. Text can also contain additional details in tooltips, identified by a dotted underline. 
+
+## Data Fields
+
+The available data fields will always appear in the following order:
 
 * **Mission Start Date** - This can refer to various events such as the time a vessel was launched, detached from a carrier, or discovered. The date displayed will contain a tooltip with additional information such as the current Mission Elapsed Time if it is still ongoing, the actual start time if you are viewing the date of a scrubbed launch, or the total elapsed mission time and how it ended if it has been completed or terminated
 * **Average Velocity** - For vessels in space this will display the average velocity, in kilometers per second, it travels along its trajectory - which could be an orbit or a hyperbolic escape path. The data field also has a tooltip showing specific speeds at its highest and lowest point along the current trajectory
@@ -41,11 +45,16 @@ There are a total of 16 data fields that can be used to show additional details 
 * **Eccentricity** - A value representing the shape of an orbit, with 0 being perfectly circular and >1 being hyperbolic (although its worth noting values <1 can still exit an SOI that is small enough)
 * **Inclination** - The degree to which the vessel's orbit is tilted to the planet's equator
 * **Orbital Period** - The amount of time, in seconds, it takes for the vessel to complete one orbit. This value can be unavailable if the orbit is hyperbolic or on an escape trajectory. If it is available, a tooltip will convert the seconds to years, days, hours, minutes and seconds as well as look back through the vessel's orbital history since entering this SOI and calculating how many times it has orbited the body
-* **Crew** - An icon will be given for each crew member aboard the vessel with a tooltip that includes their name, the date they boarded and their current elapsed time aboard in years and days. Clicking on the crew icon will take you to their Crew Details page
-* **Resources** - All the resources currently aboard the vessel are listed by their icons in this field. Details on the current amount and total capacity for each resource can be found in their tooltips
-* **Comms** - Any communications devices are displayed here with either an antenna or dish icon to denote their transmission type. Tooltips are available to give details on signal delay and what Deep Space Network station or other vessel the dishes are currently targeting
-* **Additional Resources** - Other data pertaining to the vessel and its mission not available via the Operations Tracker will show up here as icons you can click on to jump to the resource location. These can include additional mission reports, flight analysis writeups and detailed telemetry data, among other things
-* **Last Update** - The time at which this update for the vessel was posted, which means all the data in the Data Box was valid prior to this time (for example new crew members could have come aboard but the orbital information could still be the same as the previous update). Tooltip information will convert this to local time of the user and also include a count of distance traveled in kilometers up to this point, if available
+* **Crew** - An icon will be given for each crew member aboard the vessel with a tooltip that includes their name, the date they boarded and their current elapsed time aboard in years and days. Clicking on the crew icon will take you to their [Crew Roster](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Crew-Roster) page
+* **Resources** - All the resources currently aboard the vessel are listed by their icons in this field. Details on the current amount and total capacity for each resource can be found in their tooltips. Vessels carrying more than 5 resources will have scroll arrows to view them all
+* **Comms** - Any communications devices are displayed here with either an antenna or dish icon to denote their transmission type. Tooltips are available to give details on signal delay and what Deep Space Network station or other vessel the dishes are currently targeting. If a communications device is switched off it will appear greyed out. If it is on but unable to connect to a ground station due to range or occlusion, it will be crossed out to indicate no signal
+* **Related Vessel** - Points to another vessel details page with the name displayed and the association detailed in a tooltip. Can be a docked vessel, payload, lifter, etc.
+* **Additional Information** - Other data pertaining to the vessel and its mission not available via the Operations Tracker will show up here as icons you can click on to jump to the resource location. These can include videos, flight analysis writeups and detailed telemetry data, among other things
+* **Last Update** - The time at which this update for the vessel was posted, which means all the data in the Data Box was valid prior to this time. Tooltip information will convert this to local time of the user and also include a count of distance traveled in kilometers up to this point, if available
+
+### Mission History
+
+At the bottom of the **Data Box** you will find two drop-down lists containing events from before and after the current state, if any exist. < and > buttons can also be used to page through events one at a time if you don't need to jump to a specific point.
 
 # The Content Box
 
