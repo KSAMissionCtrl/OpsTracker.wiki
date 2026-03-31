@@ -70,6 +70,8 @@ All markers have the option to Lock On/Off, which tells the map to keep it cente
 
 With the position marker selected Ap/Pe markers may appear along the surface path to denote when the object reaches its furthest and nearest point to the body. You can click on these markers to display more information. Lack of one or both of these markers could be because the object is in a perfect circular orbit or the 24 hour max plot was not enough time to reach any or both apses. They also are removed when the position marker passes them.
 
+If the object is entering the atmosphere or leaving an SOI, the surface path will terminate in a marker at that time. This marker will contain similar information to Ap/Pe markers to let you know when the event will happen and what type of event it will be. After the event occurs, the popup will update with a generic message to remind you to standby for a data update.
+
 ### Path Selection
 
 When hovering your cursor over a surface path, a popup will travel along with it denoting the date and time the vessel will reach that position. Clicking on the path will open a popup identifying the object the path belongs to and additional details about its position at that time. You then have the option to open the position marker popup, which will automatically enable the lock to center it in the view.
