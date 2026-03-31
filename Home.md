@@ -12,13 +12,13 @@ In addition to letting you know where a vessel or body is or what a crew member 
 
 For more on how KSA operations work, see our [About page](http://www.kerbalspace.agency/?page_id=697).
 
-# Tags
+# Reference Tags
 
 For every page in the Ops Tracker you will see a black tag icon to the right of the title. This will let you click to load content with the tags associated with the page in the KSA website (left-click) or images on flickr (right-click). Pressing the middle-mouse button will open both. You can use these references to dig even deeper into associated KSA history.
 
 ![Tags](https://github.com/user-attachments/assets/ea9aa234-03d5-4e19-8849-b82414a0f94f)
 
-# Permalinks
+# Permalink Use
 
 To the right of the footer is a blue link icon you can click to save a permalink to share with others. It is important to use this when sharing links to the website rather than copying what is in the URL address bar as future updates to the site could break these links. Left-clicking will save the URL as-is while right-clicking will ensure that a `ut` parameter is added to the URL with the current time shown on the [Clock](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Clock-&-Event-Calendar).
 
