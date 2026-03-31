@@ -8,6 +8,10 @@ Unless otherwise specified, the term "vessel" from hereon out refers both kerbal
 
 It's important to keep in mind that all vessel pages comprise of information taken from various states they are in throughout the course of their mission. The data shown for a vessel when it is first loaded is always the most recent state, unless the URL includes a `ut` command, which will direct the page to pull data from that time period instead. There is no "realtime data stream" populating the page when viewing the most recent state, everything is simply extrapolated forward from the time of that last update to the current time. This means that certain things can sometimes be out of date pending a new status snapshot, like right after entering the atmosphere or completing a maneuver.
 
+# The Vessel Map vs The Surface Map
+
+The surface map shown for vessels is the same exact map shown for bodies, so more information on using the map can be found in the [Surface Map](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Surface-Map) section. However there is one distinct difference in that the map view for vessels is much smaller than that for bodies. This can be changed with a button under the Zoom control that is shown only when viewing vessels. This button with an Up Arrow will increase the size to match that of the map displayed from a body view. The button will switch to a Down Arrow and will allow the map to be downsized again to display the vessel details once more. Additionally switching to the body surface map via the Globe icon will bring into view the vessel and its associated layer.
+
 # Header Area
 
 Here you will see the title of the vessel, which can simply be a name or a lengthy designation to both identify the vehicle (and mission). It will match what is displayed in the Operations Menu.
@@ -22,7 +26,7 @@ In states where part information is available there will also be an icon in the 
 
 ## Additional Information
 
-The state of the vessel is given at the bottom of the Info Box, and clicking for Additional Information will open a dialog box with further details of the vessel, its mission and its current status at the time of this state. The dialog can be moved and will update with any state changes when selecting past or future events. It will always open over and sized to the vessel image if closed.
+The state of the vessel is given at the bottom of the **Info Box**, and clicking for Additional Information will open a dialog box with further details of the vessel, its mission and its current status at the time of this state. The dialog can be moved and will update with any state changes when selecting past or future events. It will always open over and sized to the vessel image if closed.
 
 ## Parts Display
 
@@ -44,11 +48,12 @@ The available data fields for normal vessel display will always appear in the fo
 * **Apoapsis** - The highest point, in kilometers, along its current trajectory. For hyperbolic orbits this does not necessarily mean the point at which it exits an SOI
 * **Eccentricity** - A value representing the shape of an orbit, with 0 being perfectly circular and >1 being hyperbolic (although its worth noting values <1 can still exit an SOI that is small enough)
 * **Inclination** - The degree to which the vessel's orbit is tilted to the planet's equator
-* **Orbital Period** - The amount of time, in seconds, it takes for the vessel to complete one orbit. This value can be unavailable if the orbit is hyperbolic or on an escape trajectory. If it is available, a tooltip will convert the seconds to years, days, hours, minutes and seconds as well as look back through the vessel's orbital history since entering this SOI and calculating how many times it has orbited the body
+* **Orbital Period** - The amount of time, in seconds, it takes for the vessel to complete one orbit. This value can be unavailable if the orbit is hyperbolic. If it is available, a tooltip will convert the seconds to years, days, hours, minutes and seconds as well as look back through the vessel's orbital history since entering this SOI and calculating how many times it has orbited the body
 * **Crew** - An icon will be given for each crew member aboard the vessel with a tooltip that includes their name, the date they boarded and their current elapsed time aboard in years and days. Clicking on the crew icon will take you to their [Crew Roster](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Crew-Roster) page
+* **Ports** - An icon will be given for each docking port on the vessel with a tooltip that will detail the port name and what vessel, if any, is currently attached to that port
 * **Resources** - All the resources currently aboard the vessel are listed by their icons in this field. Details on the current amount and total capacity for each resource can be found in their tooltips. Vessels carrying more than 5 resources will have scroll arrows to view them all
 * **Comms** - Any communications devices are displayed here with either an antenna or dish icon to denote their transmission type. Tooltips are available to give details on signal delay and what [Deep Space Network](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Deep-Space-Network) station or other vessel the dishes are currently targeting. If a communications device is switched off it will appear greyed out. If it is on but unable to connect to a ground station due to range or occlusion, it will be crossed out to indicate no signal
-* **Related Vessel** - Points to another vessel details page with the name displayed and the association detailed in a tooltip. Can be a docked vessel, payload, lifter, etc.
+* **Related Vessel** - Points to another vessel details page with the name displayed and the association detailed in a tooltip. Can be a payload, lifter, etc.
 * **Additional Information** - Other data pertaining to the vessel and its mission not available via the Operations Tracker will show up here as icons you can click on to jump to the resource location. These can include videos, flight analysis writeups and detailed telemetry data, among other things
 * **Last Update** - The time at which this update for the vessel was posted, which means all the data in the Data Box was valid prior to this time. Tooltip information will convert this to local time of the user and also include a count of distance traveled in kilometers up to this point, if available
 
@@ -122,24 +127,51 @@ Stacks will remain for a single central body until they are overwritten by stack
 
 ### Dynamic Trajectory Info
 
-This orbital view can also be used for showing current orbital data if the body being orbited has no surface map available. In this instance an information box will appear to the upper-right of the right figure to give current position, velocity and altitude data for the vessel over the surface, along with any next upcoming maneuver/apsis.
+This orbital view can also be used for showing current orbital data if the body being orbited has no surface map available. In this instance an information box will appear to the upper-right of the right figure to give current position, velocity and altitude data for the vessel over the surface, along with any next upcoming maneuver/apsis/atmo/SOI.
 
 # Live Launch Ascent
 
+You can see via the [Clock & Event Calendar](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Clock-&-Event-Calendar) when a vessel is nearing launch and use the link to visit the page at anytime during the ascent to see realtime data from the vessel. This is indeed actual data that is not extrapolated, so there are some launches that may experience data gaps during the ascent if any issues arise. If you load the page prior to lift off you will still see a static display until ~20-30s prior to launch after final polling has completed and the GO has been given by the Launch Director to proceed into final count.
 
+![Live Launch Ascent](https://github.com/user-attachments/assets/7e0e0d52-50ae-44b2-ba10-f65c270c4b6c)
+
+While watching a live ascent you will not be able to size the map upwards, and if you are in [Past History Display](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Clock-&-Event-Calendar#past-history-display) mode the time controls will be hidden until the ascent has completed. If you want to able to pause and scrub through a past ascent, see the section below, which also includes the details on what information is presented during ascents.
 
 # Launch Ascent Playback
 
-If the vessel contains a past history
+If the vessel contains a past **Mission History** event that includes "+0:00" this is the one you want to select in order to see the vessel in a state right at launch. Here you will see a field at the bottom of the **Data Box** with a link to load ascent data - if it is available. Due to technical or ascent issues the vessel may not have any launch data to stream and only static ascent updates. The majority of vessels do have launch data however. Clicking the link will load you into playback mode.
+
+![Launch Ascent Playback](https://github.com/user-attachments/assets/9c64282b-8f3f-4703-ab58-b263f5e8946c)
+
+In addition to the normal launch data covered below, an additional data field will be filled with playback controls. While the ascent is paused you can scrub back and forth by 10 or 30 second intervals. "Begin Playback" will become "Pause Playback" while the ascent is running and the timeline status shows how far into the total ascent time you have progressed.
 
 ## Ascent Data Info
+
+The info image will update regularly during the ascent to display staging and throttle changes to the vessel and engine(s). None of these images can be enlarged and the Additional Details dialog will not be available. However you can use the **Mission History** to view static ascent updates where the dialog can be shown for extra details on that portion of the ascent.
 
 ## Ascent Data Fields
 
 The available data fields for ascent vessel display will always appear in the following order:
 
+* **Mission Elapsed Time** - Will still show Time to Launch prior to L-0. Tracks the overall mission time in minutes and seconds during the ascent
+* **Velocity** - The current speed of the vessel measured first in meters per-second (m/s) then kilometers (km/s) as the speed increases. Next to it will be a throttle indicator to show the power setting of the engine(s) currently ignited. A value of 100% will always be shown for solid rocket motors if that is all that is powering the current stage
+* **Total Thrust** - The combined thrust of all the engines running on the current stage, measured in kilonewtons (kN). Next to it will be the current Thrust-to-Weight (TWR) ratio of the vessel. Any value less than 1 means the power output is not enough to accelerate the vessel
+* **Altitude** - The current height of the vessel above sea level, first in meters (m) and then kilometers (km)
+* **Apoapsis** - The highest point of the vessel's trajectory above sea level, first in meters (m) and then kilometers (km). This is the projected height as long as the engines are running and the vessel is still in the atmosphere. It will not equal the Altitude until after engine cutoff, if the vessel is on a sub-orbital path
+* **Dynamic Pressure/Periapsis** - This field starts out as Dynamic Pressure, measured first in pascals (Pa) and then kilopascals (kPa). After the vessel exceeds maximum pressure during ascent (Max Q) and the pressure falls all the way to 0 the field changes to Periapsis, measured in km. This will start negative and climb towards positive as the vessel continues to thrust. If it makes it past 70km the vessel will be in a stable orbit
+* **Inclination** - The degree to which the vessel's trajectory is angled against the body's equator. This does not always equate to the vessel's heading, as the inclination will be greatly affected by where on the surface the vessel launches from
+* **Total Mass** - Measured first in megatons (mt), reducing as needed to kilotons (kt), tonnes (t) and finally kilograms (kg)
+* **Stage Fuel** - Indicates and displays the percent of fuel remaining in all tanks being used for the current stage
+* **Total Fuel** - Indicates and displays the percent of fuel remaining in all tanks aboard the vessel being used for ascent (so it does not include payload tanks, for example)
+* **Distance Downrange** - Shows how far the vessel has traveled, measured along the ground, from the launch site. First displayed in meters, then kilometers
+* **Distance Traveled** - Shows how far the vessel has traveled, measured along its flight path, from the launch site. First displayed in meters, then kilometers
+* **Angle of Attack** - The angle of the vessel measured against its orientation to the air stream. Larger AoA will increase drag and potentially lead to unstable flight conditions. If the vessel is outside its calculated stability, the text will turn orange to indicate the vessel is not performing as expected, and the message will change as well to indicate this
+* **Pitch/Roll/Hdg** - These values are all measured in degrees and give you an idea of the vessel's current orientation while in flight. Most will have expected values calculated during ascent planning and if [these values](https://x.com/ksa_missionctrl/status/1360663530429702154) are exceeded in a +/- way then the numbers will flash the appropriate color
+
+Color flashing can be applied to any data field to indicate an anomalous or hazardous condition for the vessel.
+
 ## Ascent Data Content
 
-# The Vessel Map vs The Surface Map
+The map will update the vessel's position during the ascent and automatically track to keep both it and the launch site in view, so you do not need to move the view around yourself. You still have the ability to zoom and pan it around as you wish, but it will not allow you to move the vessel and launch site out of view. You can also still use the [Layers Control](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Surface-Map#layers-control) and make the map fullscreen.
 
-The surface map shown for vessels is the same exact map shown for bodies, so more information on using the map can be found in the [Surface Map](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Surface-Map) section. However there is one distinct difference in that the map view for vessels is much smaller than that for bodies. This can be changed with a button under the Zoom control that is shown only when viewing vessels. This button with an Up Arrow will increase the size to match that of the map displayed from a body view. The button will switch to a Down Arrow and will allow the map to be downsized again to display the vessel details once more. Additionally switching to the body surface map via the Globe icon will bring into view the vessel and its associated layer.
+As the ascent continues the color of the surface path will change as the vessel enters new phases of flight, which are dependent on the design and mission of the vessel. Major events during the ascent are also marked along the path as yellow circles. Both the paths and these circles can be hovered over with the mouse for a popup explaining what they are.
