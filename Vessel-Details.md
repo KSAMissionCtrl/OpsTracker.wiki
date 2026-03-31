@@ -22,7 +22,7 @@ In states where part information is available there will also be an icon in the 
 
 ## Additional Information
 
-The state of the vessel is given at the bottom of the Info Box, and clicking for Additional Information will open a dialog box with further details of the vessel, its mission and its current status at the time of this state. The dialog can be moved and will update with any state changes when selecting past or future events. It will always open over the vessel image if closed.
+The state of the vessel is given at the bottom of the Info Box, and clicking for Additional Information will open a dialog box with further details of the vessel, its mission and its current status at the time of this state. The dialog can be moved and will update with any state changes when selecting past or future events. It will always open over and sized to the vessel image if closed.
 
 ## Parts Display
 
@@ -34,9 +34,9 @@ In some states the image will be overlaid with a pattern of dots when the mouse 
 
 There are a total of 16 available fields in the box that can be used to show additional details about the current state of the vessel and not all are currently being used by the Operations Tracker nor will all appear at all times - only if the vessel has that data to display will the field be shown. All image icons that appear in a data field can be hovered over with the mouse cursor for a tooltip with additional information. Text can also contain additional details in tooltips, identified by a dotted underline. 
 
-## Data Fields
+## Normal Data Fields
 
-The available data fields will always appear in the following order:
+The available data fields for normal vessel display will always appear in the following order:
 
 * **Mission Start Date** - This can refer to various events such as the time a vessel was launched, detached from a carrier, or discovered. The date displayed will contain a tooltip with additional information such as the current Mission Elapsed Time if it is still ongoing, the actual start time if you are viewing the date of a scrubbed launch, or the total elapsed mission time and how it ended if it has been completed or terminated
 * **Average Velocity** - For vessels in space this will display the average velocity, in kilometers per second, it travels along its trajectory - which could be an orbit or a hyperbolic escape path. The data field also has a tooltip showing specific speeds at its highest and lowest point along the current trajectory
@@ -47,63 +47,87 @@ The available data fields will always appear in the following order:
 * **Orbital Period** - The amount of time, in seconds, it takes for the vessel to complete one orbit. This value can be unavailable if the orbit is hyperbolic or on an escape trajectory. If it is available, a tooltip will convert the seconds to years, days, hours, minutes and seconds as well as look back through the vessel's orbital history since entering this SOI and calculating how many times it has orbited the body
 * **Crew** - An icon will be given for each crew member aboard the vessel with a tooltip that includes their name, the date they boarded and their current elapsed time aboard in years and days. Clicking on the crew icon will take you to their [Crew Roster](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Crew-Roster) page
 * **Resources** - All the resources currently aboard the vessel are listed by their icons in this field. Details on the current amount and total capacity for each resource can be found in their tooltips. Vessels carrying more than 5 resources will have scroll arrows to view them all
-* **Comms** - Any communications devices are displayed here with either an antenna or dish icon to denote their transmission type. Tooltips are available to give details on signal delay and what Deep Space Network station or other vessel the dishes are currently targeting. If a communications device is switched off it will appear greyed out. If it is on but unable to connect to a ground station due to range or occlusion, it will be crossed out to indicate no signal
+* **Comms** - Any communications devices are displayed here with either an antenna or dish icon to denote their transmission type. Tooltips are available to give details on signal delay and what [Deep Space Network](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Deep-Space-Network) station or other vessel the dishes are currently targeting. If a communications device is switched off it will appear greyed out. If it is on but unable to connect to a ground station due to range or occlusion, it will be crossed out to indicate no signal
 * **Related Vessel** - Points to another vessel details page with the name displayed and the association detailed in a tooltip. Can be a docked vessel, payload, lifter, etc.
 * **Additional Information** - Other data pertaining to the vessel and its mission not available via the Operations Tracker will show up here as icons you can click on to jump to the resource location. These can include videos, flight analysis writeups and detailed telemetry data, among other things
 * **Last Update** - The time at which this update for the vessel was posted, which means all the data in the Data Box was valid prior to this time. Tooltip information will convert this to local time of the user and also include a count of distance traveled in kilometers up to this point, if available
 
-### Mission History
+## Mission History
 
-At the bottom of the **Data Box** you will find two drop-down lists containing events from before and after the current state, if any exist. < and > buttons can also be used to page through events one at a time if you don't need to jump to a specific point.
+At the bottom of the **Data Box** you will find two drop-down lists containing events from before and after the current state, if any exist. Selecting one will take you straight to that event while < and > buttons can also be used to page through events one at a time.
+
+Missions still in progress can have a Scheduled Event in the Next drop-down list which will bring up a dialog with more information on what is planned for the future.
+
+## Ascent Data Fields
+
+TODO
 
 # The Content Box
 
-This area at the bottom of the page can be used differently depending on the current mission state being displayed. All the possibilities are given examples below.
-
-**NOTE:** The dynamic map is currently a bit finicky on load sometimes but can generally be fixed by selecting the Fullscreen option beneath the Zoom controls or upsizing the map
+This area at the bottom of the page can be used differently depending on the current mission state.
 
 ## General Information
 
-![](https://i.imgur.com/aXQ8c6w.png)
+![General Information](https://github.com/user-attachments/assets/22c27da4-b81d-4c73-b437-cec46e0e1a57)
 
-Various images depicting mission states or information such as blueprints can be shown with tooltips on mouse over that will contain more information. These images are completely freeform and stick to no structure or format and simply apply to the current state of the current mission.
+Various images like those above depicting mission states or information such as blueprints can be shown with tooltips on mouse over that will contain more information. These images are completely freeform and stick to no structure or format and simply apply to the current state of the current mission.
 
 ## Launch Location
 
-![](https://i.imgur.com/MwFNuIn.png)
+![Launch Location](https://github.com/user-attachments/assets/991819f1-434d-43bd-a2b4-cbe0c11ce8c8)
 
 Some states early on in the mission can use the dynamic map to show the location from where the vessel is being launched on the surface of Kerbin
 
-## Trajectory Tracking
+## Static Trajectory Tracking
 
-![](https://i.imgur.com/L9qF9uM.png)
+![Static Trajectory Tracking](https://github.com/user-attachments/assets/b806acc8-2931-41cc-a234-b83d3b368892)
 
-A basic extension of the launch location feature has the icon move with each vessel state during a launch ascent to show the progress of the vessel as it travels downrange, up into the air and back down during its flight
+A basic extension of the launch location feature has the icon move with each vessel state during a launch ascent to show the progress of the vessel as it travels downrange, up into the air and back down during its sub-orbital flight. This can also be used later in longer orbital missions to show return trajectory updates after entering the atmosphere.
 
-## Orbital Tracking
+This map is also compatible with the [Ground Stations](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Surface-Map#ground-stations) layer display.
 
-![](https://i.imgur.com/wLScRfb.png)
+## Dynamic Trajectory Tracking
 
-A more complex use of the dynamic map is plotting the path of a vessel on orbit across the surface of the body, which can at times be a lengthy computation. The Operations Tracker will always try to render 3 complete orbits of a vessel, successively colored green, yellow and red. If the total time of 3 orbits exceeds 100,000 seconds then a notice will appear asking if 1 orbit should be rendered instead of 3. Regardless of the choice made by the user, the calculations can be stopped at any time and the results will still be plotted. So if you go for 3 and decide it's taking too long you can still see what was calculated up to that point. Once a plot is displayed, a button will appear on the map allowing you to re-run the calculations from the current time to refresh the data.
+![Dynamic Trajectory Tracking](https://github.com/user-attachments/assets/fdbcc964-dd72-4935-8237-c97ab20b30b6)
 
-Clicking on the representative marker for the vessel, which will depend on the vessel type, will open a popup with information on its current position, velocity and altitude above sea level.
+A more complex use of the dynamic map is plotting the path of a vessel on orbit across the surface of the body, which can at times be a lengthy computation. The Operations Tracker will always try to render 3 complete orbits of a vessel, successively colored green, yellow and red. The calculations can be stopped at any time and the results will still be plotted. Once a plot is displayed, a button will appear on the map allowing you to re-run the calculations from the current time to refresh the data. The data will also refresh itself if the vessel marker runs out of path.
 
-Hovering the cursor over an orbital line will popup information on which orbit it is and at what time and date the vessel will arrive at that location over the surface. Clicking on the line will display even more data such as the velocity and altitude the vessel will be at that point in time.
+If you leave the vessel page while a calculation is running, it will be paused. Returning to the same vessel page will cause the calculations to continue from where they left off. If you switch to viewing another vessel on orbit that can be plotted you will be prompted to toss or continue the paused calculations for the other vessel. Once the calculations are complete, they do not have to be run again when you come back to that vessel page as long as you haven't calculated a plot for another vessel, changed mission state, begun a new session by closing and re-opening the tab or reloading the page in the browser.
 
-If you leave the vessel page while a calculation is running, it will be paused. Returning to the same vessel page will cause the calculations to continue from where they left off. If you switch to viewing another vessel on orbit that can be plotted for 3 periods you will be prompted to toss or continue the paused calculations for the other vessel. If the other vessel asks for your choice in plotting 1 or 3 orbits, not selecting an option will keep the paused calculation data available for continuation if you return to that vessel page. Once the calculations are complete, they do not have to be run again when you come back to that vessel page as long as you haven't calculated a plot for another vessel, begun a new session by closing and re-opening the tab or refreshing the page in the browser.
+Individual orbits can have their visibility toggled via the [Layers Control](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Surface-Map#layers-control), and any markers associated with that orbit will also be shown/hidden. The vessel marker will always remain visible.
 
-Apoapsis and Periapsis markers will appear along the orbit and can be clicked on to see at what date and time the vessel will reach these positions and how much time remains until then. Once a marker is passed it will move to the next orbit or be removed from the map if no further orbits have been plotted.
+### Marker Selection
 
-Individual orbits can have their visibility toggled via the [Layers control](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Surface-Map#layers-control), and any markers associated with that orbit will also be shown/hidden.
+Clicking on the representative marker for the vessel, which will depend on the vessel type, will open a popup with information on its current position, velocity and altitude above sea level. The marker has the option to Lock On/Off, which tells the map to keep it centered as it moves or not. This will only go into effect while the popup is displayed. The text is the command, not the status of the lock - so "Lock Off" means it is currently locked on and clicking the option will disable the lock.
+
+Ap/Pe markers may appear along the current orbit path to denote when the vessel reaches its furthest and nearest point to the body. You can click on these markers to display more information. Lack of one or both of these markers could be because the vessel is in a perfect circular orbit or the plot calculation was cancelled before it could reach any or both apses. They also are removed when the position marker passes them and placed on the following orbit if there is one.
+
+If the vessel is entering the atmosphere or leaving an SOI, the surface path will terminate in a marker at that time. This marker will contain similar information to Ap/Pe markers to let you know when the event will happen and what type of event it will be. After the event occurs, the popup will update with a generic message to remind you to standby for a data update.
+
+### Path Selection
+
+When hovering your cursor over a surface path, a popup will travel along with it denoting the orbit number, date and time the vessel will reach that position. Clicking on the path will open a popup with additional details about its position at that time. You then have the option to open the position marker popup, which will automatically enable the lock to center it in the view.
 
 ## Static Orbit Display
 
-![](https://i.imgur.com/e4ONoSI.png)
+![Static Orbit Display](https://github.com/user-attachments/assets/f65c0180-85c3-4676-8459-e6b170096445)
 
-Surface plotting of vessels on orbit will only be done if the orbital data loaded for that state matches the orbital data loaded for the Orbital View, which is the _current_ orbital data. If you peruse back in the mission history and reach a state where the orbit was different than it is for the current time then you will see a static representation of the orbit from the ecliptic and polar viewpoints to get an idea of its previous shape. The viewpoints are consistent across orbital changes so moving through the history states you can get an accurate sense of relative motion in the changes made to the orbit over time.
+Surface plotting of vessels on orbit will only be done if the orbital data loaded for that state matches the orbital data loaded for the [Orbital View](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Orbital-View), which is always _current_ orbital data. If you peruse back in the mission history and reach a state where the orbit was different than it is for the current time then you will see a static representation of the orbit from the ecliptic and polar viewpoints to get an idea of its previous shape.
 
-This orbital view can also be used for current orbital states if the body being orbited has no surface map data. In this instance an information box will also appear to still give current position, velocity and altitude data for the vessel over the surface, which can't yet be displayed.
+These initial viewpoints of the orbits can be changed because both are independent Orbital View figures and can be manipulated as such. They are labeled in the bottom-left corner to remind you what state they will reset to if you click the refresh icon in the lower-right. Button controls let you spin/tilt the views consistently if you want to keep the two aligned.
+
+### Orbit Stacking
+
+![Orbit Stacking](https://github.com/user-attachments/assets/a939cacf-8cee-473d-9915-1ff6610dd8c6)
+
+Although by default the Orbital Views load the trajectories from the same perspective so you can see changes to the orbit over time as you work through the mission history, some changes can be harder to see if they are not large and after a lot of state changes you may lose track of which direction the orbit changed. Clicking the + in the upper-left corner of the left figure will keep the current orbit (colored white amongst any others) visible through state changes. You can also hide all other stacked orbits by using the eye icon. The trash can will remove all stacked orbits or you can unstack them individually by again clicking the + button.
+
+Stacks will remain for a single central body until they are overwritten by stacking an orbit around a new body. So if you have several stacked trajectories for when the vessel is orbiting Kerbin and it transitions to Mun orbit, the stack will not affect the single orbits rendered for this body and will return once you get back to a Kerbin orbit. But if you stack any orbits around Mun, the Kerbin ones will be tossed. Changing vessels will also dump stacks.
+
+### Dynamic Trajectory Info
+
+This orbital view can also be used for showing current orbital data if the body being orbited has no surface map available. In this instance an information box will appear to the upper-right of the right figure to give current position, velocity and altitude data for the vessel over the surface, along with any next upcoming maneuver/apsis.
 
 # The Vessel Map vs The Surface Map
 
-The surface map shown for vessels is the same exact map shown for bodies, so more information on using the map can be found in the [Surface Map](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Surface-Map) section. However there is one distinct difference in that the map view for vessels is much smaller than that for bodies. This can be changed with a map button under the Zoom control that is shown only when viewing vessels. This button with an Up Arrow will increase the size to match that of the map displayed from a body view. The button will switch to a Down Arrow and will allow the map to be downsized again to display the vessel details once more. Additionally vessel plots will not display when switching over to the body view of the surface using the Globe icon under the Zoom control.
+The surface map shown for vessels is the same exact map shown for bodies, so more information on using the map can be found in the [Surface Map](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Surface-Map) section. However there is one distinct difference in that the map view for vessels is much smaller than that for bodies. This can be changed with a button under the Zoom control that is shown only when viewing vessels. This button with an Up Arrow will increase the size to match that of the map displayed from a body view. The button will switch to a Down Arrow and will allow the map to be downsized again to display the vessel details once more. Additionally switching to the body surface map via the Globe icon will bring into view the vessel and its associated layer.
