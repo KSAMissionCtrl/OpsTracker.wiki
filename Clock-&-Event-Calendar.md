@@ -53,7 +53,7 @@ When viewing a live ascent or maneuver, you will not be able to use the time/eve
 At the far right end of the controls is a double arrow ending in a pipe. This is a dual-function button for both the initial click and during the Fast-Forward (FF) period.
 
 - **Initial Left Click:** The clock will auto-advance to the next update event that fires
-- **Initial Right Click:** The clock will auto-advance to the next update event for the current vessel you are looking at. Any other events will still trigger, and you will see badges appear in the [Operations Menu](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Navigation#the-operations-menu) to indicate other vessels that have received updates
+- **Initial Right Click:** The clock will auto-advance to the next update event for the current vessel you are looking at. Any other events will still trigger, and you will see badges appear in the [Operations Menu](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Operations-Menu) to indicate other vessels that have received updates
 
 When the auto-FF is in effect, the icon will pulse and hovering over it will show you how much time remains until the event is triggered.
 
