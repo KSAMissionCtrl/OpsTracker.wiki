@@ -1,4 +1,4 @@
-When in the [Orbital View](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Orbital-View) you can select a body and be given the option to view its surface map if such data is available. Clicking this option will hide the Orbital View and load a [Leaflet](http://leafletjs.com/) map you can interact with in various ways. You can return to the Orbital View by clicking the Close button beneath the Zoom & Fullscreen controls, or clicking again on the body in the [Operations Menu](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Navigation).
+When in the [Orbital View](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Orbital-View) you can select a body and be given the option to view its surface map if such data is available. Clicking this option will hide the Orbital View and load a [Leaflet](http://leafletjs.com/) map you can interact with in various ways. You can return to the Orbital View by clicking the Close button beneath the Zoom & Fullscreen controls, or clicking again on the body in the [Operations Menu](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Operations-Menu).
 
 ![surface map](https://github.com/user-attachments/assets/05527838-8180-4b42-b8e1-6d2a7e9a1e7b)
 
@@ -78,7 +78,7 @@ When hovering your cursor over a surface path, a popup will travel along with it
 
 ## Flight Tracks
 
-Aircraft in the Inactive Vessels section of the [Operations Menu](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Navigation) can be selected to show their flight history as a surface path on the map of Kerbin. You can add as many aircraft plots to the map as you wish by selecting them from the menu. They will not appear when viewing [Vessel Details](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Vessel-Details) but will be re-loaded when the Surface Map is displayed again. Track colors are assigned in a fixed order that loops and have no meaning other than to distinguish paths from one another. Due to the number of tracks that can be displayed, a group show/hide checkbox is provided.
+Aircraft in the Inactive Vessels section of the [Operations Menu](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Operations-Menu) can be selected to show their flight history as a surface path on the map of Kerbin. You can add as many aircraft plots to the map as you wish by selecting them from the menu. They will not appear when viewing [Vessel Details](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Vessel-Details) but will be re-loaded when the Surface Map is displayed again. Track colors are assigned in a fixed order that loops and have no meaning other than to distinguish paths from one another. Due to the number of tracks that can be displayed, a group show/hide checkbox is provided.
 
 ![Flight Tracks](https://github.com/user-attachments/assets/7c8fb71a-9a97-41d1-9abb-9e9e2b33039f)
 
@@ -96,7 +96,7 @@ This information appears in a dialog box and allows you to see a photo from the 
 
 ### Remove Track
 
-While you can show/hide the track using the **Layer Control**, removing it also removes it from the control. You will have to select it in the [Operations Menu](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Navigation) to bring it back into view. Removed paths will also not be re-added to the map when returning from a [Vessel Details](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Vessel-Details) page.
+While you can show/hide the track using the **Layer Control**, removing it also removes it from the control. You will have to select it in the [Operations Menu](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Operations-Menu) to bring it back into view. Removed paths will also not be re-added to the map when returning from a [Vessel Details](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Vessel-Details) page.
 
 ### Show Altitude
 
