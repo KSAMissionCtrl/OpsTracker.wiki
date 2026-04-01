@@ -58,3 +58,9 @@ This dialog box can also be used to display information on any transient or orbi
 The Kerbol System view does not use a central light source and all bodies are flat-shaded for better visibility at the large scales the system requires.
 
 When viewing individual systems or bodies however the light source is calculated to shine on the body according to its position around Kerbol at the current time stated by the [Clock](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Clock-&-Event-Calendar).
+
+# URL Commands
+
+You can attach commands to the end of the URL to perform actions to the figure upon page load. Elements in [] are optional.
+
+* `&obt=Bodyname,VessName,Eph,SMA,Ecc,Inc,RAAN,Arg,TrueAnom[,Type]` - Loads the `Bodyname`, creates the orbit defined by the various parameters, labels it with `VessName` and colors it by `Type` (asteroid, probe, debris, ship, station). Omitting `Type` will just use a default grey color
