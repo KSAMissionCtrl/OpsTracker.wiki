@@ -12,6 +12,6 @@ All change indicators can be cleared by hovering your cursor over them and some 
 
 Updates for when you are viewing the site in realtime and in [Past History](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Clock-&-Event-Calendar#past-history-display) mode do not share data, so looking at previous events in a live setting will have its own cache to remember what you have seen. This is erased every time you back up the clock to a point earlier than you last visited.
 
-Paging through a vessel's **Mission History** will also use change notifiers to make clear what differs between mission states, again this is separate from the data used to track the vessel's most recent updates.
+Paging through a vessel's Mission History will also use change notifiers to make clear what differs between mission states, again this is separate from the data used to track the vessel's most recent updates.
 
 For more details on how the site tracks your viewing progress, see [Local Storage & Cache](https://github.com/KSAMissionCtrl/OpsTracker/wiki#local-storage--cache)
