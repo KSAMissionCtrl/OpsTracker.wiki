@@ -18,7 +18,7 @@ For every page in the Ops Tracker you will see a black tag icon to the right of 
 
 ![Tags](https://github.com/user-attachments/assets/ea9aa234-03d5-4e19-8849-b82414a0f94f)
 
-For system views, using the tag icon will also look for references to any moons in orbit around the body. If you only want to see things from the central body, use the [Body Information Dialog](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Orbital-View#body-information-dialog).
+For system [Orbital Views](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Orbital-View), using the tag icon will also look for references to any moons in orbit around the body. If you only want to see things from the central body, use the [Body Information Dialog](https://github.com/KSAMissionCtrl/OpsTracker/wiki/Orbital-View#body-information-dialog).
 
 # Permalink Use
 
