@@ -49,6 +49,8 @@ If there are any vessels or asteroids currently in orbit around the central body
 
 Unlike vessels and named asteroids, planets and moons do not have pages with additional details but instead you can learn more about them through the Body Information Dialog, which will always initially appear in the upper-left corner of the figure but can be moved around after it has been opened. Selecting a new body will update the dialog with new information. If the body has moons, you will be given the option to view its system figure, which gives you access to the system even if no vessels are in orbit there. If the body has no moons, you can still view the body alone and anything that is currently orbiting it will be displayed as well. If the surface of the body has been mapped, you will also be given the option to show the Surface Map.
 
+The body image, whether it actually has one or not, can also be used to open additional resources for the body just like [Reference Tags](https://github.com/KSAMissionCtrl/OpsTracker/wiki#reference-tags). This is best used as an easier way to access such data for moons and individual data for central system bodies, which load all moons when using the tag icon next to the title.
+
 This dialog box can also be used to display information on any transient or orbiting non-named ATN asteroids in situations where viewing the surface is not an option
 
 # Lighting Accuracy
