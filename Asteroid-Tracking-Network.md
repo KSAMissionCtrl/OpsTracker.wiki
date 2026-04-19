@@ -38,6 +38,16 @@ You can de-clutter the view by using the filter controls at the top of the figur
 
 All filter options are compiled from available catalog objects, so there aren't any which when active alone will show zero objects. You can right-click the reset icon in the upper-right corner if you want to reset all the filters but not otherwise affect the state of the figure.
 
+## Filter Controls
+
+Left-click item: The item is selected or unselected, all other items are unaffected  
+Right-click item: The item becomes the only one selected in the list
+
+You can also click on the "caption", or the first item in the list for additional behaviors.
+
+Left-click: All items in the list are unselected  
+Right-click: Selection of items in the list is reversed
+
 # Object Search
 
 The search box under the filter options can be used to find a specific object by its UID, which is the same designation it has in the ATN catalog. The search will select the item if it finds it among the visible objects. It will not find and show the object if it has been filtered out.
