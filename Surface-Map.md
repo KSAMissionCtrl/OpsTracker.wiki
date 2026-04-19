@@ -124,6 +124,16 @@ It's important to note that while an object may be able to _see_ a ground statio
 
 This layer lets you not only see the position of every successful release of a KerBalloon on the body's surface, additional controls will appear in the top left corner to filter them. Each drop-down is self-explanatory and you can track which filters are active by noting a check mark next to the item.
 
+## Filter Controls
+
+Left-click item: The item is selected or unselected, all other items are unaffected  
+Right-click item: The item becomes the only one selected in the list
+
+You can also click on the "caption", or the first item in the list for additional behaviors.
+
+Left-click: All items in the list are unselected  
+Right-click: Selection of items in the list is reversed
+
 # URL Commands
 
 You can add several commands to the end of the URL to perform actions to the surface map upon page load. Variables enclosed in [] are optional. These commands will only have an effect for bodies with a surface map available. All commands can be used together unless otherwise specified.
