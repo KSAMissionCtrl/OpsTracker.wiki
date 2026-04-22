@@ -16,7 +16,7 @@ Clicking on paths and markers can open popups with additional details. Multiple 
 
 In the upper-left corner you will find the Zoom control, which you can click to zoom in and out until the max/min zoom levels are reached, at which point the + or - will become disabled. Beneath the zoom control is the option to take the map into a fullscreen view, which you can exit out of with the Esc key. Additional controls may appear here and are detailed in their related Wiki areas.
 
-In the lower-left you will find the Cursor Information control, which will tell you details about what lies beneath the current cursor position. Above the control is a scale bar for the current view.
+In the lower-left you will find the Cursor Information control, which will tell you details about what lies beneath the current cursor position. 
 
 In the upper-right corner you will find the **Layers Control**, which you can use to show and hide various elements on the map.
 
@@ -49,8 +49,6 @@ While data is being loaded into the map the **Layers Control** will remain visib
 ![Measurement Control](https://github.com/user-attachments/assets/df35b5a7-0258-4fb1-8f78-94474b5d3a4e)
 
 Clicking on the ruler button in the upper-left of the map will allow you to measure distances across the surface of the currently loaded body. Click anywhere on the map to begin drawing a line that will read out distance as it is extended across the map. Clicking again once will place a waypoint and allow the path to move in a new direction. Double-clicking will end the path and display a list of all the points placed. You can then start to draw as many additional paths as you want. Clicking the ruler button will deactivate the measurement tool and erase all the paths - they are not saved. If you want to remove individual paths you can click the X in the end measurement bubble. If multiple paths are laid down, you can click once on the end measurement bubble if you want to re-open the popup containing a list of the waypoint coordinates.
-
-**NOTE** The original plugin was giving results that were off roughly by a factor of 10. This has been corrected but not with much accuracy over long distances. If you are covering more than a few hundred kilometers we recommend using the waypoint coordinates output and copying them into our [online tool](http://kerbalspace.agency/Tracker/distance.htm) for more accurate distance measurement. We will look into a more accurate correction for a later update.
 
 # Surface Paths
 
